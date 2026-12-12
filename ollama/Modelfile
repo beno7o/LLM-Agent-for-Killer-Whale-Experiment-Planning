@@ -1,0 +1,6 @@
+# Same weights as qwen3:8b with an 8192-token context (Ollama's default 4096 silently truncates agent prompts;
+# 8192 is the largest that stays 100% on an 8 GB laptop GPU).
+# Create with: ollama create qwen3-8b-ctx8k -f ollama/Modelfile
+FROM qwen3:8b
+PARAMETER num_ctx 8192
+

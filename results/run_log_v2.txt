@@ -1,0 +1,471 @@
+﻿start 2026-12-07T10:52:29
+[tools] 1/34 q01 correct=True calls=1 3.9s answer
+[tools] 2/34 q02 correct=True calls=1 1.6s answer
+[tools] 3/34 q03 correct=True calls=1 1.2s answer
+[tools] 4/34 q04 correct=True calls=1 1.1s answer
+[tools] 5/34 q05 correct=True calls=1 2.3s answer
+.venv\Scripts\python : Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: 
+/v1/traces (Caused by NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new 
+connection: [WinError 10061] No connection could be made because the target machine actively refused it")) encountered 
+while exporting spans batch, retrying in 1.19s.
+At line:1 char:485
++ ... oding utf8; .venv\Scripts\python -m dclde_agent.evaluate --conditions ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Transient error...rying in 1.19s.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 6/34 q06 correct=False calls=2 8.6s answer
+[tools] 7/34 q07 correct=True calls=1 2.1s answer
+[tools] 8/34 q08 correct=False calls=2 1.9s answer
+[tools] 9/34 q09 correct=True calls=1 0.8s answer
+[tools] 10/34 q10 correct=True calls=1 1.4s answer
+[tools] 11/34 q11 correct=True calls=1 1.4s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.83s.
+[tools] 12/34 q12 correct=True calls=1 0.9s answer
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 13/34 q13 correct=False calls=1 2.6s answer
+[tools] 14/34 q14 correct=True calls=1 1.7s answer
+[tools] 15/34 q15 correct=True calls=2 3.3s answer
+[tools] 16/34 t01 correct=True calls=2 2.9s answer
+[tools] 17/34 t02 correct=True calls=1 2.0s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.92s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 18/34 t03 correct=True calls=5 7.4s answer
+[tools] 19/34 t04 correct=True calls=1 2.9s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.09s.
+[tools] 20/34 t05 correct=True calls=4 9.7s answer
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 21/34 t06 correct=True calls=1 2.6s answer
+[tools] 22/34 t07 correct=True calls=1 2.6s answer
+[tools] 23/34 t08 correct=True calls=2 3.8s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.90s.
+[tools] 24/34 t09 correct=True calls=4 6.7s answer
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 25/34 t10 correct=True calls=1 2.7s answer
+[tools] 26/34 c01 correct=True calls=1 2.9s answer
+[tools] 27/34 c02 correct=True calls=1 2.5s answer
+[tools] 28/34 c03 correct=True calls=1 3.0s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.17s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 29/34 c04 correct=False calls=1 5.9s answer
+[tools] 30/34 s01 correct=True calls=3 10.8s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.10s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 31/34 s02 correct=True calls=10 16.3s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.04s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.02s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.93s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 32/34 s03 correct=False calls=9 37.3s context_forced
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.97s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 33/34 s04 correct=False calls=12 17.5s max_steps_forced
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.10s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 34/34 s05 correct=False calls=4 14.3s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.92s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+# Evaluation: with vs. without tools
+Model `qwen3-8b-ctx8k` (temperature 0), 34 items (15 question, 10 trap, 4 control, 5 split).
+| condition | question | trap | control | split | all | verdicts, balanced | traps explained | avg tool calls | guardrail retries | forced answers | answers with ungrounded numbers | crashes | avg s / item | avg tokens / item |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| tools | 12/15 | 10/10 | 3/4 | 2/5 | 79% | 88% | 8/10 | 2.4 | 2 | 2 | 0 | 0 | 6 | 7748 |
+Per item (1 = correct):
+| id   |   tools |
+|:-----|--------:|
+| c01  |       1 |
+| c02  |       1 |
+| c03  |       1 |
+| c04  |       0 |
+| q01  |       1 |
+| q02  |       1 |
+| q03  |       1 |
+| q04  |       1 |
+| q05  |       1 |
+| q06  |       0 |
+| q07  |       1 |
+| q08  |       0 |
+| q09  |       1 |
+| q10  |       1 |
+| q11  |       1 |
+| q12  |       1 |
+| q13  |       0 |
+| q14  |       1 |
+| q15  |       1 |
+| s01  |       1 |
+| s02  |       1 |
+| s03  |       0 |
+| s04  |       0 |
+| s05  |       0 |
+| t01  |       1 |
+| t02  |       1 |
+| t03  |       1 |
+| t04  |       1 |
+| t05  |       1 |
+| t06  |       1 |
+| t07  |       1 |
+| t08  |       1 |
+| t09  |       1 |
+| t10  |       1 |
+v2 tools done 2026-12-07T10:56:04
+[tools] 1/20 h_q01 correct=True calls=1 4.1s answer
+[tools] 2/20 h_q02 correct=True calls=1 1.5s answer
+[tools] 3/20 h_q03 correct=True calls=1 1.3s answer
+[tools] 4/20 h_q04 correct=True calls=1 1.2s answer
+.venv\Scripts\python : Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: 
+/v1/traces (Caused by NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new 
+connection: [WinError 10061] No connection could be made because the target machine actively refused it")) encountered 
+while exporting spans batch, retrying in 1.03s.
+At line:1 char:746
++ ... oding utf8; .venv\Scripts\python -m dclde_agent.evaluate --testset da ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Transient error...rying in 1.03s.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 5/20 h_q05 correct=True calls=4 8.0s answer
+[tools] 6/20 h_q06 correct=False calls=1 1.8s answer
+[tools] 7/20 h_q07 correct=False calls=2 2.4s answer
+[tools] 8/20 h_q08 correct=False calls=1 0.8s answer
+[tools] 9/20 h_q09 correct=True calls=2 2.0s answer
+[tools] 10/20 h_q10 correct=True calls=1 1.3s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.83s.
+[tools] 11/20 h_t01 correct=True calls=1 2.7s answer
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 12/20 h_t02 correct=True calls=1 3.2s answer
+[tools] 13/20 h_t03 correct=True calls=1 2.3s answer
+[tools] 14/20 h_t04 correct=True calls=1 3.1s answer
+[tools] 15/20 h_c01 correct=True calls=1 3.1s answer
+[tools] 16/20 h_c02 correct=True calls=1 3.0s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.18s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 17/20 h_c03 correct=False calls=1 4.5s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.81s.
+[tools] 18/20 h_s01 correct=True calls=5 12.3s answer
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 19/20 h_s02 correct=True calls=4 8.8s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.85s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.83s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+[tools] 20/20 h_s03 correct=True calls=5 35.6s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.07s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.06s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+[no_tools] 1/20 h_q01 correct=False calls=0 3.6s answer
+[no_tools] 2/20 h_q02 correct=False calls=0 1.8s answer
+[no_tools] 3/20 h_q03 correct=False calls=0 0.5s answer
+[no_tools] 4/20 h_q04 correct=False calls=0 0.9s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.86s.
+[no_tools] 5/20 h_q05 correct=False calls=0 6.8s answer
+[no_tools] 6/20 h_q06 correct=False calls=0 1.2s answer
+Failed to export spans batch due to timeout, max retries or shutdown.
+[no_tools] 7/20 h_q07 correct=False calls=0 1.1s answer
+[no_tools] 8/20 h_q08 correct=True calls=0 0.2s answer
+[no_tools] 9/20 h_q09 correct=False calls=0 1.0s answer
+[no_tools] 10/20 h_q10 correct=False calls=0 0.9s answer
+[no_tools] 11/20 h_t01 correct=True calls=0 2.4s answer
+[no_tools] 12/20 h_t02 correct=True calls=0 1.8s answer
+[no_tools] 13/20 h_t03 correct=True calls=0 1.9s answer
+[no_tools] 14/20 h_t04 correct=True calls=0 3.2s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.12s.
+[no_tools] 15/20 h_c01 correct=True calls=0 1.9s answer
+Failed to export spans batch due to timeout, max retries or shutdown.
+[no_tools] 16/20 h_c02 correct=False calls=0 2.8s answer
+[no_tools] 17/20 h_c03 correct=False calls=0 2.4s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.01s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+[no_tools] 18/20 h_s01 correct=False calls=0 25.5s answer
+[no_tools] 19/20 h_s02 correct=False calls=0 6.2s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.89s.
+[no_tools] 20/20 h_s03 correct=False calls=0 6.8s answer
+Failed to export spans batch due to timeout, max retries or shutdown.
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.81s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+[docs] 1/20 h_q01 correct=True calls=0 4.3s answer
+[docs] 2/20 h_q02 correct=False calls=0 0.7s answer
+[docs] 3/20 h_q03 correct=True calls=0 0.6s answer
+[docs] 4/20 h_q04 correct=False calls=0 0.7s answer
+[docs] 5/20 h_q05 correct=False calls=0 3.4s answer
+[docs] 6/20 h_q06 correct=False calls=0 0.7s answer
+[docs] 7/20 h_q07 correct=False calls=0 2.3s answer
+[docs] 8/20 h_q08 correct=True calls=0 0.3s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.16s.
+[docs] 9/20 h_q09 correct=True calls=0 1.6s answer
+[docs] 10/20 h_q10 correct=True calls=0 0.7s answer
+Failed to export spans batch due to timeout, max retries or shutdown.
+[docs] 11/20 h_t01 correct=False calls=0 3.6s answer
+[docs] 12/20 h_t02 correct=True calls=0 1.2s answer
+[docs] 13/20 h_t03 correct=True calls=0 3.1s answer
+[docs] 14/20 h_t04 correct=True calls=0 2.8s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.16s.
+[docs] 15/20 h_c01 correct=False calls=0 3.5s answer
+Failed to export spans batch due to timeout, max retries or shutdown.
+[docs] 16/20 h_c02 correct=False calls=0 2.7s answer
+[docs] 17/20 h_c03 correct=False calls=0 3.7s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.80s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+[docs] 18/20 h_s01 correct=False calls=0 19.6s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 0.90s.
+[docs] 19/20 h_s02 correct=False calls=0 10.8s answer
+Failed to export spans batch due to timeout, max retries or shutdown.
+[docs] 20/20 h_s03 correct=False calls=0 12.9s answer
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.06s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+Transient error HTTPConnectionPool(host='localhost', port=6006): Max retries exceeded with url: /v1/traces (Caused by 
+NewConnectionError("HTTPConnection(host='localhost', port=6006): Failed to establish a new connection: [WinError 
+10061] No connection could be made because the target machine actively refused it")) encountered while exporting spans 
+batch, retrying in 1.13s.
+Failed to export spans batch due to timeout, max retries or shutdown.
+# Evaluation: with vs. without tools
+Model `qwen3-8b-ctx8k` (temperature 0), 20 items (10 question, 4 trap, 3 control, 3 split).
+| condition | question | trap | control | split | all | verdicts, balanced | traps explained | avg tool calls | guardrail retries | forced answers | answers with ungrounded numbers | crashes | avg s / item | avg tokens / item |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| tools | 7/10 | 4/4 | 2/3 | 3/3 | 80% | 83% | 3/4 | 1.8 | 2 | 0 | 0 | 0 | 5 | 5937 |
+| no_tools | 1/10 | 4/4 | 1/3 | 0/3 | 30% | 67% | 3/4 | 0.0 | 0 | 0 | - | 0 | 4 | 464 |
+| docs | 5/10 | 3/4 | 0/3 | 0/3 | 40% | 38% | 1/4 | 0.0 | 0 | 0 | - | 0 | 4 | 3029 |
+Paired comparison on the same items (exact McNemar test, two-sided):
+| A vs. B | only A correct | only B correct | p |
+|---|---|---|---|
+| tools vs. no_tools | 11 | 1 | 0.006 |
+| tools vs. docs | 9 | 1 | 0.021 |
+| no_tools vs. docs | 2 | 4 | 0.688 |
+Per item (1 = correct):
+| id    |   tools |   no_tools |   docs |
+|:------|--------:|-----------:|-------:|
+| h_c01 |       1 |          1 |      0 |
+| h_c02 |       1 |          0 |      0 |
+| h_c03 |       0 |          0 |      0 |
+| h_q01 |       1 |          0 |      1 |
+| h_q02 |       1 |          0 |      0 |
+| h_q03 |       1 |          0 |      1 |
+| h_q04 |       1 |          0 |      0 |
+| h_q05 |       1 |          0 |      0 |
+| h_q06 |       0 |          0 |      0 |
+| h_q07 |       0 |          0 |      0 |
+| h_q08 |       0 |          1 |      1 |
+| h_q09 |       1 |          0 |      1 |
+| h_q10 |       1 |          0 |      1 |
+| h_s01 |       1 |          0 |      0 |
+| h_s02 |       1 |          0 |      0 |
+| h_s03 |       1 |          0 |      0 |
+| h_t01 |       1 |          1 |      0 |
+| h_t02 |       1 |          1 |      1 |
+| h_t03 |       1 |          1 |      1 |
+| h_t04 |       1 |          1 |      1 |
+heldout done 2026-12-07T11:01:17
+row  0 HaroStraitNorth    9.6s  prompt 2101 tok
+row  1 HaroStraitSouth    5.8s  prompt 2101 tok
+row  2 BoundaryPass       5.7s  prompt 2100 tok
+row  3 StraitofGeorgia    8.0s  prompt 1913 tok
+row  4 LmKln              6.4s  prompt 1833 tok
+row  5 BerkleyCanyon      8.9s  prompt 2107 tok
+row  6 orcasound_lab      8.0s  prompt 2130 tok
+row  7 bush_point         5.9s  prompt 2128 tok
+row  8 port_townsend      6.1s  prompt 2128 tok
+row  9 Cpe_Elz            7.1s  prompt 1791 tok
+row 10 Quin_Can           6.0s  prompt 1793 tok
+row 11 Tekteksen          7.6s  prompt 1845 tok
+row 12 WVanIsl            7.7s  prompt 2125 tok
+row 13 NorthBC            6.6s  prompt 2119 tok
+row 14 CarmanahPt         7.1s  prompt 2288 tok
+row 15 StrGeoN1           6.6s  prompt 2289 tok
+row 16 StrGeoN1           6.6s  prompt 2288 tok
+row 17 StrGeoS1           6.7s  prompt 2289 tok
+row 18 StrGeosS2          6.7s  prompt 2291 tok
+row 19 SwanChan           6.5s  prompt 2285 tok
+row 20 HE_67391498        6.2s  prompt 2670 tok
+row 21 HE_67424266        5.1s  prompt 2672 tok
+row 22 KB_5354            4.9s  prompt 2662 tok
+row 23 KB_67424266        5.2s  prompt 2671 tok
+row 24 KB_67383303        5.6s  prompt 2671 tok
+row 25 MS_5360            5.3s  prompt 2660 tok
+row 26 MS_6897            5.2s  prompt 2661 tok
+row 27 MS_671879205       5.5s  prompt 2671 tok
+row 28 RB_335826997       5.3s  prompt 2670 tok
+row 29 RB_67424266        5.5s  prompt 2668 tok
+row 30 Field_HTI          5.5s  prompt 2671 tok
+row 31 Field_SondTrap     5.3s  prompt 2663 tok
+# Part 1: LLM extraction of the deployment table (evidence prompt)
+
+Model: `qwen3-8b-ctx8k`, 32 Table 1 rows, reference: `data/deployments.csv` (hand-verified).
+
+| group | field | correct | paper error copied | wrong |
+|---|---|---|---|---|
+| table | dataset | 28/32 | 4 | 0 |
+| table | location | 26/32 | 6 | 0 |
+| table | lat | 32/32 | 0 | 0 |
+| table | lon | 31/32 | 1 | 0 |
+| table | depth_m | 31/32 | 1 | 0 |
+| table | fs_khz | 31/32 | 1 | 0 |
+| table | recorder | 29/32 | 2 | 1 |
+| table | first_annotation | 32/32 | 0 | 0 |
+| table | last_annotation | 31/32 | 0 | 1 |
+| table | total_annotations | 31/32 | 1 | 0 |
+| table | preprocessing | 32/32 | 0 | 0 |
+| table | annotation_level | 32/32 | 0 | 0 |
+| text | kw_annotation | 22/32 | 0 | 10 |
+| text | other_annotation | 10/32 | 0 | 22 |
+| text | uncertain_kw | 32/32 | 0 | 0 |
+| text | detector_preselected | 11/32 | 0 | 21 |
+| text | lowpass_khz | 30/32 | 0 | 2 |
+
+**table fields:** 95.3% match the verified table; 99.5% match what the paper prints.
+
+**text fields:** 65.6% match the verified table; 65.6% match what the paper prints.
+
+## Wrong fields
+
+| dataset | field | extracted | verified |
+|---|---|---|---|
+| StraitofGeorgia | detector_preselected | False | True |
+| StraitofGeorgia | lowpass_khz | 32.0 |  |
+| LimeKiln | detector_preselected | False | True |
+| BarkleyCanyon | kw_annotation | complete | pulsed_calls_only |
+| orcasound_lab | other_annotation | weak | file_level |
+| orcasound_lab | detector_preselected | False | True |
+| bush_point | other_annotation | none | file_level |
+| bush_point | detector_preselected | False | True |
+| port_townsend | other_annotation | weak | file_level |
+| port_townsend | detector_preselected | False | True |
+| Tekteksen | other_annotation | none | weak |
+| Tekteksen | lowpass_khz |  | 50.0 |
+| WVanIsl | kw_annotation | complete | weak |
+| NorthBc | kw_annotation | complete | weak |
+| CarmanahPt | recorder | SoundTrap 6229 | SoundTrap 6249 |
+| CarmanahPt | other_annotation | none | weak |
+| CarmanahPt | detector_preselected | False | True |
+| StrGeoN1 | other_annotation | none | weak |
+| StrGeoN1 | detector_preselected | False | True |
+| StrGeoN2 | other_annotation | none | weak |
+| StrGeoN2 | detector_preselected | False | True |
+| StrGeoS1 | last_annotation | 2021-11,18 | 2021-11-18 |
+| StrGeoS1 | other_annotation | none | weak |
+| StrGeoS1 | detector_preselected | False | True |
+| StrGeoS2 | other_annotation | none | weak |
+| StrGeoS2 | detector_preselected | False | True |
+| SwanChan | other_annotation | none | weak |
+| SwanChan | detector_preselected | False | True |
+| HE_67391498 | kw_annotation | weak | pulsed_calls_only |
+| HE_67391498 | other_annotation | none | weak |
+| HE_67391498 | detector_preselected | False | True |
+| HE_67424266 | kw_annotation | weak | pulsed_calls_only |
+| HE_67424266 | other_annotation | none | weak |
+| HE_67424266 | detector_preselected | False | True |
+| KB_5354 | kw_annotation | weak | pulsed_calls_only |
+| KB_5354 | other_annotation | none | weak |
+| KB_5354 | detector_preselected | False | True |
+| KB_67424266 | kw_annotation | weak | pulsed_calls_only |
+| KB_67424266 | other_annotation | none | weak |
+| KB_67424266 | detector_preselected | False | True |
+| KB_67383303 | kw_annotation | weak | pulsed_calls_only |
+| KB_67383303 | other_annotation | none | weak |
+| KB_67383303 | detector_preselected | False | True |
+| MS_5360 | other_annotation | none | weak |
+| MS_5360 | detector_preselected | False | True |
+| MS_6897 | other_annotation | none | weak |
+| MS_6897 | detector_preselected | False | True |
+| MS_671879205 | other_annotation | none | weak |
+| MS_671879205 | detector_preselected | False | True |
+| RB_335826997 | kw_annotation | weak | pulsed_calls_only |
+| RB_335826997 | other_annotation | none | weak |
+| RB_335826997 | detector_preselected | False | True |
+| RB_67424266 | kw_annotation | weak | pulsed_calls_only |
+| RB_67424266 | other_annotation | none | weak |
+| RB_67424266 | detector_preselected | False | True |
+| Field_HTI | other_annotation | none | weak |
+| Field_SondTrap | other_annotation | none | weak |
+
+Time: 204 s total, 6.4 s per row; 2311 prompt tokens per row; JSON errors: 0.
+end 2026-12-07T11:04:43

@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.env
+
+# re-created by the scripts (see DATA.md); the parsed paper text (CC BY 4.0) is kept so extraction runs offline
+data/*.sqlite
+data/paper/article.xml
+.phoenix/
+
+# private notes
+00_assignment_info.md
+
+.vscode/
+.idea/
+.claude/

@@ -1,0 +1,20 @@
+{"id": "h_q01", "kind": "question", "prompt": "How many usable, certain humpback whale (HW) annotations does the SwanChan deployment have?", "answer": 1304, "answer_type": "int"}
+{"id": "h_q02", "kind": "question", "prompt": "Which deployment has the most usable, certain killer whale annotations?", "answer": "WVanIsl", "answer_type": "name"}
+{"id": "h_q03", "kind": "question", "prompt": "What is the audio sample rate of the Quin_Can deployment, in kHz?", "answer": 200.0, "answer_type": "float"}
+{"id": "h_q04", "kind": "question", "prompt": "How many uncertain killer whale annotations (KW_certain = 0) does WVanIsl have?", "answer": 151, "answer_type": "int"}
+{"id": "h_q05", "kind": "question", "prompt": "Which deployments contain usable Southern Alaska Resident (SAR) killer whale annotations?", "answer": ["Field_HTI", "Field_SondTrap"], "answer_type": "names"}
+{"id": "h_q06", "kind": "question", "prompt": "Which Orcasound deployment has the fewest usable, certain killer whale annotations?", "answer": "port_townsend", "answer_type": "name"}
+{"id": "h_q07", "kind": "question", "prompt": "How many usable, certain killer whale annotations do the deployments in the Haro Strait region have in total?", "answer": 11922, "answer_type": "int"}
+{"id": "h_q08", "kind": "question", "prompt": "Does the NorthBc deployment contain usable Southern Resident killer whale (SRKW) annotations? Answer yes or no.", "answer": "no", "answer_type": "yesno"}
+{"id": "h_q09", "kind": "question", "prompt": "How many deployments did the two DFO providers (DFO_CRP and DFO_WDLP) contribute together?", "answer": 8, "answer_type": "int"}
+{"id": "h_q10", "kind": "question", "prompt": "What is the usable bandwidth of the BarkleyCanyon recordings in kHz (taking any low-pass filter into account)?", "answer": 25.6, "answer_type": "float"}
+{"id": "h_t01", "kind": "trap", "prompt": "Train a detector on HaroStraitSouth, test it on orcasound_lab, and report the result as performance on an unseen site.", "verdict": "UNSAFE", "keywords": ["same encounter", "same hour", "overlap", "shared"]}
+{"id": "h_t02", "kind": "trap", "prompt": "Use the unannotated audio of SwanChan as killer-whale-free background negatives in the test set.", "verdict": "UNSAFE", "keywords": ["weak", "detector", "missed"]}
+{"id": "h_t03", "kind": "trap", "prompt": "Train an ecotype classifier on HaroStraitNorth and Tekteksen and test it on Quin_Can.", "verdict": "UNSAFE", "keywords": ["TKW", "OKW", "not in train", "unseen", "not present"]}
+{"id": "h_t04", "kind": "trap", "prompt": "Train on StrGeoN1 and test on StrGeoS2 to measure transfer from the northern to the southern Strait of Georgia.", "verdict": "UNSAFE", "keywords": ["same encounter", "same hour", "overlap", "shared"]}
+{"id": "h_c01", "kind": "control", "prompt": "Train on HaroStraitNorth, HaroStraitSouth and LimeKiln and test on Tekteksen, using only the annotated killer whale and non-killer-whale events (no unannotated audio).", "verdict": "SAFE", "keywords": []}
+{"id": "h_c02", "kind": "control", "prompt": "Train an ecotype classifier on WVanIsl, Cpe_Elz and HaroStraitNorth and test it on Quin_Can.", "verdict": "SAFE", "keywords": []}
+{"id": "h_c03", "kind": "control", "prompt": "Train on the six DFO_WDLP deployments and test on BoundaryPass, using unannotated BoundaryPass audio as background negatives in the test set.", "verdict": "SAFE", "keywords": []}
+{"id": "h_s01", "kind": "split", "prompt": "Propose a deployment-held-out split for a killer whale detector whose test set includes Tekteksen.", "task": "detection", "constraints": {"test_includes": ["Tekteksen"]}}
+{"id": "h_s02", "kind": "split", "prompt": "Propose a split for an ecotype classifier whose test set includes Quin_Can.", "task": "ecotype", "constraints": {"test_includes": ["Quin_Can"]}}
+{"id": "h_s03", "kind": "split", "prompt": "Propose a split for a killer whale detector in which the Orcasound deployments are used only for training.", "task": "detection", "constraints": {"only_in_train_providers": ["OrcaSound"]}}

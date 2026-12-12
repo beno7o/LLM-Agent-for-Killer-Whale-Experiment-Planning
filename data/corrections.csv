@@ -1,0 +1,18 @@
+dataset,field,paper_value,verified_value,evidence
+LimeKiln,fs_khz,150.0,250,"Text: 'digitized at 250 kHz'. Annotations reach 125 kHz, impossible at 150 kHz (Nyquist 75 kHz)."
+BoundaryPass,total_annotations,2121,2021,Annotations.csv has 2021 rows for BoundaryPass (Table 2 row sums to 2048).
+RB_67424266,lon,149.53,-149.53,"Sign missing; same site as RB_335826997 (-149.53), Alaska is west of Greenwich."
+RB_67424266,recorder,ST300-67424267,ST300-67424266,Digit typo: the dataset name and the HE/KB deployments of the same unit use 67424266.
+Field_SondTrap,depth_m,8-10,20-30,Text: recordings after June 16th 2021 used a SoundTrap ST300 'deployed at 20-30 m depth'; 8-10 m is the HTI hydrophone.
+BarkleyCanyon,location,Berkley Canyon,Barkley Canyon,Spelling (ONC Barkley Canyon; Annotations.csv uses BarkleyCanyon).
+port_townsend,location,Port Townsand,Port Townsend,Spelling.
+HE_67391498,location,Hinchinbroook Entrance,Hinchinbrook Entrance,Spelling.
+HE_67424266,location,Hinchinbroook Entrance,Hinchinbrook Entrance,Spelling.
+SwanChan,location,Swansen Channel,Swanson Channel,Spelling (text: 'Swanson Channel').
+NorthBc,location,Northern Mainland British Colombia,Northern Mainland British Columbia,Spelling.
+Tekteksen,recorder,Ocean Soncics IC Listen,Ocean Sonics icListen,Spelling.
+LimeKiln,dataset,LmKln,LimeKiln,Name used in Annotations.csv (same total annotation count).
+BarkleyCanyon,dataset,BerkleyCanyon,BarkleyCanyon,Name used in Annotations.csv (same total annotation count).
+NorthBc,dataset,NorthBC,NorthBc,Name used in Annotations.csv (same total annotation count).
+StrGeoN2,dataset,StrGeoN1,StrGeoN2,Name used in Annotations.csv (same total annotation count).
+StrGeoS2,dataset,StrGeosS2,StrGeoS2,Name used in Annotations.csv (same total annotation count).

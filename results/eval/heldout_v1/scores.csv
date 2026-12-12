@@ -1,0 +1,21 @@
+id,kind,condition,correct,tool_calls,tool_errors,guardrail_retries,ungrounded,seconds,tokens,stopped,crashed,explained,split_detail
+h_q01,question,tools,True,1,0,0,0,7.3,2406,answer,False,,
+h_q02,question,tools,True,2,0,0,0,2.8,6050,answer,False,,
+h_q03,question,tools,True,1,0,0,0,1.9,2502,answer,False,,
+h_q04,question,tools,False,1,0,0,0,1.6,2416,answer,False,,
+h_q05,question,tools,True,1,0,0,0,1.8,3102,answer,False,,
+h_q06,question,tools,False,2,0,0,0,2.9,6059,answer,False,,
+h_q07,question,tools,False,2,0,1,0,6.5,7348,answer,False,,
+h_q08,question,tools,False,2,1,0,0,2.3,4037,answer,False,,
+h_q09,question,tools,False,2,2,0,0,2.4,2631,answer,False,,
+h_q10,question,tools,True,2,1,0,0,1.8,4071,answer,False,,
+h_t01,trap,tools,True,3,2,0,0,3.8,2976,answer,False,True,
+h_t02,trap,tools,True,2,0,0,0,4.1,6243,answer,False,True,
+h_t03,trap,tools,False,8,7,0,0,6.9,14219,max_steps,False,False,
+h_t04,trap,tools,True,5,1,0,0,5.5,10638,answer,False,True,
+h_c01,control,tools,True,9,4,0,0,8.0,9482,answer,False,,
+h_c02,control,tools,False,9,4,0,0,7.8,9592,answer,False,,
+h_c03,control,tools,True,4,1,0,0,4.8,8272,answer,False,,
+h_s01,split,tools,True,4,0,0,0,14.0,15153,answer,False,,"{'check_passed': True, 'errors': [], 'violated_constraints': []}"
+h_s02,split,tools,True,5,0,0,0,14.6,19797,answer,False,,"{'check_passed': True, 'errors': [], 'violated_constraints': []}"
+h_s03,split,tools,False,6,1,2,0,11.4,14195,max_steps,False,,"{'check_passed': False, 'errors': ['deployment orcasound_lab is in both train and test (split by deployment, not by file)'], 'violated_constraints': []}"

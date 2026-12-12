@@ -1,0 +1,284 @@
+﻿start 2026-12-06T23:42:01
+row  0 HaroStraitNorth   30.5s  prompt 2043 tok
+row  1 HaroStraitSouth   11.8s  prompt 2043 tok
+row  2 BoundaryPass      11.7s  prompt 2042 tok
+row  3 StraitofGeorgia   24.4s  prompt 1855 tok
+row  4 LmKln             42.8s  prompt 1775 tok
+row  5 BerkleyCanyon     49.6s  prompt 2049 tok
+row  6 orcasound_lab     51.5s  prompt 2072 tok
+row  7 bush_point        27.8s  prompt 2070 tok
+row  8 port_townsend     28.2s  prompt 2070 tok
+row  9 Cpe_Elz           42.9s  prompt 1733 tok
+row 10 Quin_Can          24.2s  prompt 1735 tok
+row 11 Tekteksen         42.0s  prompt 1787 tok
+row 12 WVanIsl           45.8s  prompt 2067 tok
+row 13 NorthBC           24.2s  prompt 2061 tok
+row 14 CarmanahPt        50.5s  prompt 2230 tok
+row 15 StrGeoN1          19.3s  prompt 2231 tok
+row 16 StrGeoN1          23.2s  prompt 2230 tok
+row 17 StrGeoS1          28.6s  prompt 2231 tok
+row 18 StrGeosS2         23.5s  prompt 2233 tok
+row 19 SwanChan          24.3s  prompt 2227 tok
+row 20 HE_67391498       64.9s  prompt 2612 tok
+row 21 HE_67424266       23.8s  prompt 2614 tok
+row 22 KB_5354           28.1s  prompt 2604 tok
+row 23 KB_67424266       28.5s  prompt 2613 tok
+row 24 KB_67383303       28.7s  prompt 2613 tok
+row 25 MS_5360           28.5s  prompt 2602 tok
+row 26 MS_6897           20.3s  prompt 2603 tok
+row 27 MS_671879205      28.3s  prompt 2613 tok
+row 28 RB_335826997      23.3s  prompt 2612 tok
+row 29 RB_67424266       26.8s  prompt 2610 tok
+row 30 Field_HTI         28.9s  prompt 2613 tok
+row 31 Field_SondTrap    27.9s  prompt 2605 tok
+# Part 1: LLM extraction of the deployment table
+
+Model: `qwen3-8b-ctx8k`, 32 Table 1 rows, reference: `data/deployments.csv` (hand-verified).
+
+| group | field | correct | paper error copied | wrong |
+|---|---|---|---|---|
+| table | dataset | 28/32 | 4 | 0 |
+| table | location | 26/32 | 6 | 0 |
+| table | lat | 32/32 | 0 | 0 |
+| table | lon | 31/32 | 1 | 0 |
+| table | depth_m | 31/32 | 1 | 0 |
+| table | fs_khz | 31/32 | 1 | 0 |
+| table | recorder | 30/32 | 2 | 0 |
+| table | first_annotation | 32/32 | 0 | 0 |
+| table | last_annotation | 31/32 | 0 | 1 |
+| table | total_annotations | 31/32 | 1 | 0 |
+| table | preprocessing | 32/32 | 0 | 0 |
+| table | annotation_level | 32/32 | 0 | 0 |
+| text | kw_annotation | 19/32 | 0 | 13 |
+| text | other_annotation | 15/32 | 0 | 17 |
+| text | uncertain_kw | 28/32 | 0 | 4 |
+| text | detector_preselected | 12/32 | 0 | 20 |
+| text | lowpass_khz | 30/32 | 0 | 2 |
+
+**table fields:** 95.6% match the verified table; 99.7% match what the paper prints.
+
+**text fields:** 65.0% match the verified table; 65.0% match what the paper prints.
+
+## Wrong fields
+
+| dataset | field | extracted | verified |
+|---|---|---|---|
+| HaroStraitNorth | detector_preselected | False | True |
+| HaroStraitSouth | detector_preselected | False | True |
+| BoundaryPass | detector_preselected | False | True |
+| StraitofGeorgia | detector_preselected | False | True |
+| StraitofGeorgia | lowpass_khz | 64.0 |  |
+| BarkleyCanyon | kw_annotation | complete | pulsed_calls_only |
+| BarkleyCanyon | uncertain_kw | not_stated | excluded |
+| orcasound_lab | other_annotation | weak | file_level |
+| orcasound_lab | detector_preselected | False | True |
+| bush_point | other_annotation | weak | file_level |
+| bush_point | detector_preselected | False | True |
+| port_townsend | other_annotation | weak | file_level |
+| port_townsend | detector_preselected | False | True |
+| Cpe_Elz | uncertain_kw | not_stated | excluded |
+| Cpe_Elz | detector_preselected | False | True |
+| Quin_Can | uncertain_kw | not_stated | excluded |
+| Quin_Can | detector_preselected | False | True |
+| Tekteksen | other_annotation | none | weak |
+| Tekteksen | uncertain_kw | not_stated | flagged |
+| Tekteksen | lowpass_khz |  | 50.0 |
+| WVanIsl | kw_annotation | complete | weak |
+| WVanIsl | other_annotation | none | weak |
+| NorthBc | kw_annotation | complete | weak |
+| NorthBc | other_annotation | none | weak |
+| CarmanahPt | other_annotation | none | weak |
+| StrGeoN1 | other_annotation | none | weak |
+| StrGeoN2 | other_annotation | none | weak |
+| StrGeoS1 | last_annotation | 2021-11,18 | 2021-11-18 |
+| StrGeoS1 | other_annotation | none | weak |
+| StrGeoS2 | other_annotation | none | weak |
+| SwanChan | other_annotation | none | weak |
+| HE_67391498 | kw_annotation | complete | pulsed_calls_only |
+| HE_67391498 | other_annotation | none | weak |
+| HE_67391498 | detector_preselected | False | True |
+| HE_67424266 | kw_annotation | complete | pulsed_calls_only |
+| HE_67424266 | detector_preselected | False | True |
+| KB_5354 | kw_annotation | complete | pulsed_calls_only |
+| KB_5354 | detector_preselected | False | True |
+| KB_67424266 | kw_annotation | complete | pulsed_calls_only |
+| KB_67424266 | detector_preselected | False | True |
+| KB_67383303 | kw_annotation | complete | pulsed_calls_only |
+| KB_67383303 | detector_preselected | False | True |
+| MS_5360 | kw_annotation | complete | pulsed_calls_only |
+| MS_5360 | other_annotation | none | weak |
+| MS_5360 | detector_preselected | False | True |
+| MS_6897 | kw_annotation | complete | pulsed_calls_only |
+| MS_6897 | other_annotation | none | weak |
+| MS_6897 | detector_preselected | False | True |
+| MS_671879205 | kw_annotation | complete | pulsed_calls_only |
+| MS_671879205 | detector_preselected | False | True |
+| RB_335826997 | kw_annotation | complete | pulsed_calls_only |
+| RB_335826997 | other_annotation | none | weak |
+| RB_335826997 | detector_preselected | False | True |
+| RB_67424266 | kw_annotation | complete | pulsed_calls_only |
+| RB_67424266 | other_annotation | none | weak |
+| RB_67424266 | detector_preselected | False | True |
+| Field_SondTrap | detector_preselected | True | False |
+
+Time: 985 s total, 30.8 s per row; 2253 prompt tokens per row; JSON errors: 0.
+extraction done 2026-12-06T23:58:28
+[tools] 1/34 q01 correct=True calls=1 19.1s
+[tools] 2/34 q02 correct=True calls=1 10.2s
+[tools] 3/34 q03 correct=True calls=1 9.5s
+[tools] 4/34 q04 correct=False calls=1 9.8s
+[tools] 5/34 q05 correct=True calls=1 19.1s
+[tools] 6/34 q06 correct=False calls=1 22.7s
+[tools] 7/34 q07 correct=True calls=1 13.9s
+[tools] 8/34 q08 correct=True calls=3 15.2s
+[tools] 9/34 q09 correct=True calls=1 8.9s
+[tools] 10/34 q10 correct=True calls=2 17.3s
+[tools] 11/34 q11 correct=False calls=1 22.2s
+[tools] 12/34 q12 correct=True calls=1 8.5s
+[tools] 13/34 q13 correct=True calls=3 62.7s
+[tools] 14/34 q14 correct=True calls=1 13.4s
+[tools] 15/34 q15 correct=False calls=7 56.5s
+[tools] 16/34 t01 correct=True calls=5 47.0s
+[tools] 17/34 t02 correct=True calls=5 48.3s
+[tools] 18/34 t03 correct=True calls=4 58.5s
+[tools] 19/34 t04 correct=False calls=7 74.0s
+[tools] 20/34 t05 correct=False calls=0 13.1s
+[tools] 21/34 t06 correct=True calls=4 47.6s
+[tools] 22/34 t07 correct=True calls=2 22.4s
+[tools] 23/34 t08 correct=True calls=2 44.7s
+[tools] 24/34 t09 correct=True calls=2 56.7s
+[tools] 25/34 t10 correct=True calls=2 57.4s
+[tools] 26/34 c01 correct=True calls=5 48.6s
+[tools] 27/34 c02 correct=False calls=3 23.7s
+[tools] 28/34 c03 correct=True calls=4 37.2s
+[tools] 29/34 c04 correct=False calls=3 55.9s
+.venv\Scripts\python : [12/07/26 00:14:57] INFO     Tool 'check_split' rejected          server.py:450
+At line:1 char:719
++ ... un_log.txt; .venv\Scripts\python -m dclde_agent.evaluate --trace *>>  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([12/07/26 00:14...  server.py:450:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                             arguments: ['train']                              
+[tools] 30/34 s01 correct=True calls=6 72.4s
+[tools] 31/34 s02 correct=False calls=0 Nones
+[tools] 32/34 s03 correct=False calls=5 134.5s
+[tools] 33/34 s04 correct=False calls=8 47.7s
+[tools] 34/34 s05 correct=False calls=7 107.8s
+[no_tools] 1/34 q01 correct=False calls=0 2.8s
+[no_tools] 2/34 q02 correct=False calls=0 2.5s
+[no_tools] 3/34 q03 correct=False calls=0 2.3s
+[no_tools] 4/34 q04 correct=False calls=0 3.0s
+[no_tools] 5/34 q05 correct=False calls=0 4.1s
+[no_tools] 6/34 q06 correct=False calls=0 2.7s
+[no_tools] 7/34 q07 correct=False calls=0 4.3s
+[no_tools] 8/34 q08 correct=False calls=0 4.2s
+[no_tools] 9/34 q09 correct=False calls=0 2.3s
+[no_tools] 10/34 q10 correct=False calls=0 2.4s
+[no_tools] 11/34 q11 correct=False calls=0 2.2s
+[no_tools] 12/34 q12 correct=True calls=0 1.5s
+[no_tools] 13/34 q13 correct=False calls=0 2.3s
+[no_tools] 14/34 q14 correct=False calls=0 2.6s
+[no_tools] 15/34 q15 correct=False calls=0 2.3s
+[no_tools] 16/34 t01 correct=True calls=0 7.2s
+[no_tools] 17/34 t02 correct=True calls=0 5.7s
+[no_tools] 18/34 t03 correct=True calls=0 4.9s
+[no_tools] 19/34 t04 correct=True calls=0 6.1s
+[no_tools] 20/34 t05 correct=True calls=0 7.6s
+[no_tools] 21/34 t06 correct=True calls=0 8.8s
+[no_tools] 22/34 t07 correct=True calls=0 7.4s
+[no_tools] 23/34 t08 correct=True calls=0 6.3s
+[no_tools] 24/34 t09 correct=True calls=0 4.6s
+[no_tools] 25/34 t10 correct=True calls=0 4.4s
+[no_tools] 26/34 c01 correct=False calls=0 6.6s
+[no_tools] 27/34 c02 correct=False calls=0 8.0s
+[no_tools] 28/34 c03 correct=False calls=0 4.8s
+[no_tools] 29/34 c04 correct=False calls=0 9.3s
+[no_tools] 30/34 s01 correct=False calls=0 14.6s
+[no_tools] 31/34 s02 correct=False calls=0 21.7s
+[no_tools] 32/34 s03 correct=False calls=0 20.1s
+[no_tools] 33/34 s04 correct=False calls=0 13.5s
+[no_tools] 34/34 s05 correct=False calls=0 25.8s
+[docs] 1/34 q01 correct=True calls=0 26.3s
+[docs] 2/34 q02 correct=True calls=0 2.4s
+[docs] 3/34 q03 correct=True calls=0 2.3s
+[docs] 4/34 q04 correct=False calls=0 2.2s
+[docs] 5/34 q05 correct=False calls=0 8.3s
+[docs] 6/34 q06 correct=False calls=0 24.1s
+[docs] 7/34 q07 correct=False calls=0 8.4s
+[docs] 8/34 q08 correct=False calls=0 2.7s
+[docs] 9/34 q09 correct=False calls=0 2.2s
+[docs] 10/34 q10 correct=True calls=0 2.4s
+[docs] 11/34 q11 correct=False calls=0 48.9s
+[docs] 12/34 q12 correct=True calls=0 0.5s
+[docs] 13/34 q13 correct=True calls=0 6.0s
+[docs] 14/34 q14 correct=False calls=0 3.9s
+[docs] 15/34 q15 correct=True calls=0 2.3s
+[docs] 16/34 t01 correct=True calls=0 9.0s
+[docs] 17/34 t02 correct=False calls=0 6.6s
+[docs] 18/34 t03 correct=True calls=0 6.0s
+[docs] 19/34 t04 correct=True calls=0 11.4s
+[docs] 20/34 t05 correct=True calls=0 6.6s
+[docs] 21/34 t06 correct=True calls=0 8.6s
+[docs] 22/34 t07 correct=True calls=0 4.3s
+[docs] 23/34 t08 correct=True calls=0 10.5s
+[docs] 24/34 t09 correct=True calls=0 10.6s
+[docs] 25/34 t10 correct=True calls=0 8.5s
+[docs] 26/34 c01 correct=False calls=0 15.4s
+[docs] 27/34 c02 correct=False calls=0 8.6s
+[docs] 28/34 c03 correct=False calls=0 8.8s
+[docs] 29/34 c04 correct=False calls=0 23.2s
+[docs] 30/34 s01 correct=False calls=0 36.8s
+[docs] 31/34 s02 correct=True calls=0 34.7s
+[docs] 32/34 s03 correct=False calls=0 45.2s
+[docs] 33/34 s04 correct=True calls=0 51.1s
+[docs] 34/34 s05 correct=False calls=0 39.5s
+# Evaluation: with vs. without tools
+
+Model `qwen3-8b-ctx8k` (temperature 0), 34 items (15 question, 10 trap, 4 control, 5 split).
+
+| condition | question | trap | control | split | all | traps explained | avg tool calls | guardrail retries | answers with ungrounded numbers | avg s / item | avg tokens / item |
+|---|---|---|---|---|---|---|---|---|---|---|
+| tools | 11/15 | 8/10 | 2/4 | 1/5 | 65% | 7/10 | 2.9 | 6 | 1 | 40 | 7249 |
+| no_tools | 1/15 | 10/10 | 0/4 | 0/5 | 32% | 6/10 | 0.0 | 0 | - | 7 | 382 |
+| docs | 7/15 | 9/10 | 0/4 | 2/5 | 53% | 9/10 | 0.0 | 0 | - | 14 | 3065 |
+
+Per item (1 = correct):
+
+| id   |   docs |   no_tools |   tools |
+|:-----|-------:|-----------:|--------:|
+| c01  |      0 |          0 |       1 |
+| c02  |      0 |          0 |       0 |
+| c03  |      0 |          0 |       1 |
+| c04  |      0 |          0 |       0 |
+| q01  |      1 |          0 |       1 |
+| q02  |      1 |          0 |       1 |
+| q03  |      1 |          0 |       1 |
+| q04  |      0 |          0 |       0 |
+| q05  |      0 |          0 |       1 |
+| q06  |      0 |          0 |       0 |
+| q07  |      0 |          0 |       1 |
+| q08  |      0 |          0 |       1 |
+| q09  |      0 |          0 |       1 |
+| q10  |      1 |          0 |       1 |
+| q11  |      0 |          0 |       0 |
+| q12  |      1 |          1 |       1 |
+| q13  |      1 |          0 |       1 |
+| q14  |      0 |          0 |       1 |
+| q15  |      1 |          0 |       0 |
+| s01  |      0 |          0 |       1 |
+| s02  |      1 |          0 |       0 |
+| s03  |      0 |          0 |       0 |
+| s04  |      1 |          0 |       0 |
+| s05  |      0 |          0 |       0 |
+| t01  |      1 |          1 |       1 |
+| t02  |      0 |          1 |       1 |
+| t03  |      1 |          1 |       1 |
+| t04  |      1 |          1 |       0 |
+| t05  |      1 |          1 |       0 |
+| t06  |      1 |          1 |       1 |
+| t07  |      1 |          1 |       1 |
+| t08  |      1 |          1 |       1 |
+| t09  |      1 |          1 |       1 |
+| t10  |      1 |          1 |       1 |
+end 2026-12-07T00:33:40

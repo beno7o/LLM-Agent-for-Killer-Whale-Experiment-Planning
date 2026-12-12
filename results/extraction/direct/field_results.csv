@@ -1,0 +1,545 @@
+row,dataset,provider,field,group,extracted,verified,outcome
+0,HaroStraitNorth,JASCO_VFPA,dataset,table,HaroStraitNorth,HaroStraitNorth,correct
+0,HaroStraitNorth,JASCO_VFPA,location,table,Haro Strait Northbound,Haro Strait Northbound,correct
+0,HaroStraitNorth,JASCO_VFPA,lat,table,48.52,48.52,correct
+0,HaroStraitNorth,JASCO_VFPA,lon,table,-123.19,-123.19,correct
+0,HaroStraitNorth,JASCO_VFPA,depth_m,table,251,251,correct
+0,HaroStraitNorth,JASCO_VFPA,fs_khz,table,96.0,96.0,correct
+0,HaroStraitNorth,JASCO_VFPA,recorder,table,AMAR,AMAR,correct
+0,HaroStraitNorth,JASCO_VFPA,first_annotation,table,2017-07-08,2017-07-08,correct
+0,HaroStraitNorth,JASCO_VFPA,last_annotation,table,2017-10-24,2017-10-24,correct
+0,HaroStraitNorth,JASCO_VFPA,total_annotations,table,5326,5326,correct
+0,HaroStraitNorth,JASCO_VFPA,preprocessing,table,None,None,correct
+0,HaroStraitNorth,JASCO_VFPA,annotation_level,table,Call,Call,correct
+0,HaroStraitNorth,JASCO_VFPA,kw_annotation,text,complete,complete,correct
+0,HaroStraitNorth,JASCO_VFPA,other_annotation,text,weak,weak,correct
+0,HaroStraitNorth,JASCO_VFPA,uncertain_kw,text,not_stated,not_stated,correct
+0,HaroStraitNorth,JASCO_VFPA,detector_preselected,text,False,True,wrong
+0,HaroStraitNorth,JASCO_VFPA,lowpass_khz,text,,,correct
+1,HaroStraitSouth,JASCO_VFPA,dataset,table,HaroStraitSouth,HaroStraitSouth,correct
+1,HaroStraitSouth,JASCO_VFPA,location,table,Haro Strait Southbound,Haro Strait Southbound,correct
+1,HaroStraitSouth,JASCO_VFPA,lat,table,48.52,48.52,correct
+1,HaroStraitSouth,JASCO_VFPA,lon,table,-123.21,-123.21,correct
+1,HaroStraitSouth,JASCO_VFPA,depth_m,table,210,210,correct
+1,HaroStraitSouth,JASCO_VFPA,fs_khz,table,96.0,96.0,correct
+1,HaroStraitSouth,JASCO_VFPA,recorder,table,AMAR,AMAR,correct
+1,HaroStraitSouth,JASCO_VFPA,first_annotation,table,2017-07-08,2017-07-08,correct
+1,HaroStraitSouth,JASCO_VFPA,last_annotation,table,2017-10-24,2017-10-24,correct
+1,HaroStraitSouth,JASCO_VFPA,total_annotations,table,5170,5170,correct
+1,HaroStraitSouth,JASCO_VFPA,preprocessing,table,None,None,correct
+1,HaroStraitSouth,JASCO_VFPA,annotation_level,table,Call,Call,correct
+1,HaroStraitSouth,JASCO_VFPA,kw_annotation,text,complete,complete,correct
+1,HaroStraitSouth,JASCO_VFPA,other_annotation,text,weak,weak,correct
+1,HaroStraitSouth,JASCO_VFPA,uncertain_kw,text,not_stated,not_stated,correct
+1,HaroStraitSouth,JASCO_VFPA,detector_preselected,text,False,True,wrong
+1,HaroStraitSouth,JASCO_VFPA,lowpass_khz,text,,,correct
+2,BoundaryPass,JASCO_VFPA,dataset,table,BoundaryPass,BoundaryPass,correct
+2,BoundaryPass,JASCO_VFPA,location,table,Boundary Pass,Boundary Pass,correct
+2,BoundaryPass,JASCO_VFPA,lat,table,48.76,48.76,correct
+2,BoundaryPass,JASCO_VFPA,lon,table,-123.07,-123.07,correct
+2,BoundaryPass,JASCO_VFPA,depth_m,table,193,193,correct
+2,BoundaryPass,JASCO_VFPA,fs_khz,table,128.0,128.0,correct
+2,BoundaryPass,JASCO_VFPA,recorder,table,AMAR 418,AMAR 418,correct
+2,BoundaryPass,JASCO_VFPA,first_annotation,table,2018-09-02,2018-09-02,correct
+2,BoundaryPass,JASCO_VFPA,last_annotation,table,2019-04-02,2019-04-02,correct
+2,BoundaryPass,JASCO_VFPA,total_annotations,table,2121,2021,paper_error_copied
+2,BoundaryPass,JASCO_VFPA,preprocessing,table,None,None,correct
+2,BoundaryPass,JASCO_VFPA,annotation_level,table,Call,Call,correct
+2,BoundaryPass,JASCO_VFPA,kw_annotation,text,complete,complete,correct
+2,BoundaryPass,JASCO_VFPA,other_annotation,text,weak,weak,correct
+2,BoundaryPass,JASCO_VFPA,uncertain_kw,text,not_stated,not_stated,correct
+2,BoundaryPass,JASCO_VFPA,detector_preselected,text,False,True,wrong
+2,BoundaryPass,JASCO_VFPA,lowpass_khz,text,,,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,dataset,table,StraitofGeorgia,StraitofGeorgia,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,location,table,Strait of Georgia,Strait of Georgia,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,lat,table,49.04,49.04,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,lon,table,-123.32,-123.32,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,depth_m,table,168,168,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,fs_khz,table,64.0,64.0,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,recorder,table,GeoSpectrum M8,GeoSpectrum M8,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,first_annotation,table,2015-09-29,2015-09-29,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,last_annotation,table,2018-03-30,2018-03-30,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,total_annotations,table,2078,2078,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,preprocessing,table,None,None,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,annotation_level,table,Call,Call,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,kw_annotation,text,complete,complete,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,other_annotation,text,weak,weak,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,uncertain_kw,text,not_stated,not_stated,correct
+3,StraitofGeorgia,JASCO_VFPA_ONC,detector_preselected,text,False,True,wrong
+3,StraitofGeorgia,JASCO_VFPA_ONC,lowpass_khz,text,64.0,,wrong
+4,LimeKiln,SMRUConsulting,dataset,table,LmKln,LimeKiln,paper_error_copied
+4,LimeKiln,SMRUConsulting,location,table,Lime Kiln,Lime Kiln,correct
+4,LimeKiln,SMRUConsulting,lat,table,48.51,48.51,correct
+4,LimeKiln,SMRUConsulting,lon,table,-123.15,-123.15,correct
+4,LimeKiln,SMRUConsulting,depth_m,table,23,23,correct
+4,LimeKiln,SMRUConsulting,fs_khz,table,150.0,250,paper_error_copied
+4,LimeKiln,SMRUConsulting,recorder,table,Reson TC4032,Reson TC4032,correct
+4,LimeKiln,SMRUConsulting,first_annotation,table,2016-11-06,2016-11-06,correct
+4,LimeKiln,SMRUConsulting,last_annotation,table,2020-09-13,2020-09-13,correct
+4,LimeKiln,SMRUConsulting,total_annotations,table,1667,1667,correct
+4,LimeKiln,SMRUConsulting,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+4,LimeKiln,SMRUConsulting,annotation_level,table,Call,Call,correct
+4,LimeKiln,SMRUConsulting,kw_annotation,text,complete,complete,correct
+4,LimeKiln,SMRUConsulting,other_annotation,text,weak,weak,correct
+4,LimeKiln,SMRUConsulting,uncertain_kw,text,not_stated,not_stated,correct
+4,LimeKiln,SMRUConsulting,detector_preselected,text,True,True,correct
+4,LimeKiln,SMRUConsulting,lowpass_khz,text,,,correct
+5,BarkleyCanyon,ONC,dataset,table,BerkleyCanyon,BarkleyCanyon,paper_error_copied
+5,BarkleyCanyon,ONC,location,table,Berkley Canyon,Barkley Canyon,paper_error_copied
+5,BarkleyCanyon,ONC,lat,table,48.43,48.43,correct
+5,BarkleyCanyon,ONC,lon,table,-126.17,-126.17,correct
+5,BarkleyCanyon,ONC,depth_m,table,40,40,correct
+5,BarkleyCanyon,ONC,fs_khz,table,64.0,64.0,correct
+5,BarkleyCanyon,ONC,recorder,table,Ocean Sonics SC2,Ocean Sonics SC2,correct
+5,BarkleyCanyon,ONC,first_annotation,table,2013-05-20,2013-05-20,correct
+5,BarkleyCanyon,ONC,last_annotation,table,2014-12-04,2014-12-04,correct
+5,BarkleyCanyon,ONC,total_annotations,table,2706,2706,correct
+5,BarkleyCanyon,ONC,preprocessing,table,None,None,correct
+5,BarkleyCanyon,ONC,annotation_level,table,Call,Call,correct
+5,BarkleyCanyon,ONC,kw_annotation,text,complete,pulsed_calls_only,wrong
+5,BarkleyCanyon,ONC,other_annotation,text,weak,weak,correct
+5,BarkleyCanyon,ONC,uncertain_kw,text,not_stated,excluded,wrong
+5,BarkleyCanyon,ONC,detector_preselected,text,False,False,correct
+5,BarkleyCanyon,ONC,lowpass_khz,text,25.6,25.6,correct
+6,orcasound_lab,OrcaSound,dataset,table,orcasound_lab,orcasound_lab,correct
+6,orcasound_lab,OrcaSound,location,table,Orcasound Lab,Orcasound Lab,correct
+6,orcasound_lab,OrcaSound,lat,table,48.52,48.52,correct
+6,orcasound_lab,OrcaSound,lon,table,-123.16,-123.16,correct
+6,orcasound_lab,OrcaSound,depth_m,table,8,8,correct
+6,orcasound_lab,OrcaSound,fs_khz,table,48.0,48.0,correct
+6,orcasound_lab,OrcaSound,recorder,table,Custom,Custom,correct
+6,orcasound_lab,OrcaSound,first_annotation,table,2017-09-27,2017-09-27,correct
+6,orcasound_lab,OrcaSound,last_annotation,table,2020-09-07,2020-09-07,correct
+6,orcasound_lab,OrcaSound,total_annotations,table,1316,1316,correct
+6,orcasound_lab,OrcaSound,preprocessing,table,None,None,correct
+6,orcasound_lab,OrcaSound,annotation_level,table,Call/File,Call/File,correct
+6,orcasound_lab,OrcaSound,kw_annotation,text,pulsed_calls_only,pulsed_calls_only,correct
+6,orcasound_lab,OrcaSound,other_annotation,text,weak,file_level,wrong
+6,orcasound_lab,OrcaSound,uncertain_kw,text,excluded,excluded,correct
+6,orcasound_lab,OrcaSound,detector_preselected,text,False,True,wrong
+6,orcasound_lab,OrcaSound,lowpass_khz,text,16.5,16.5,correct
+7,bush_point,OrcaSound,dataset,table,bush_point,bush_point,correct
+7,bush_point,OrcaSound,location,table,Bush Point,Bush Point,correct
+7,bush_point,OrcaSound,lat,table,48.03,48.03,correct
+7,bush_point,OrcaSound,lon,table,-122.61,-122.61,correct
+7,bush_point,OrcaSound,depth_m,table,12.5,12.5,correct
+7,bush_point,OrcaSound,fs_khz,table,48.0,48.0,correct
+7,bush_point,OrcaSound,recorder,table,Custom,Custom,correct
+7,bush_point,OrcaSound,first_annotation,table,2020-09-07,2020-09-07,correct
+7,bush_point,OrcaSound,last_annotation,table,2020-10-19,2020-10-19,correct
+7,bush_point,OrcaSound,total_annotations,table,741,741,correct
+7,bush_point,OrcaSound,preprocessing,table,None,None,correct
+7,bush_point,OrcaSound,annotation_level,table,Call/File,Call/File,correct
+7,bush_point,OrcaSound,kw_annotation,text,pulsed_calls_only,pulsed_calls_only,correct
+7,bush_point,OrcaSound,other_annotation,text,weak,file_level,wrong
+7,bush_point,OrcaSound,uncertain_kw,text,excluded,excluded,correct
+7,bush_point,OrcaSound,detector_preselected,text,False,True,wrong
+7,bush_point,OrcaSound,lowpass_khz,text,16.5,16.5,correct
+8,port_townsend,OrcaSound,dataset,table,port_townsend,port_townsend,correct
+8,port_townsend,OrcaSound,location,table,Port Townsand,Port Townsend,paper_error_copied
+8,port_townsend,OrcaSound,lat,table,48.14,48.14,correct
+8,port_townsend,OrcaSound,lon,table,-122.76,-122.76,correct
+8,port_townsend,OrcaSound,depth_m,table,8,8,correct
+8,port_townsend,OrcaSound,fs_khz,table,48.0,48.0,correct
+8,port_townsend,OrcaSound,recorder,table,Custom,Custom,correct
+8,port_townsend,OrcaSound,first_annotation,table,2020-09-08,2020-09-08,correct
+8,port_townsend,OrcaSound,last_annotation,table,2020-10-08,2020-10-08,correct
+8,port_townsend,OrcaSound,total_annotations,table,341,341,correct
+8,port_townsend,OrcaSound,preprocessing,table,None,None,correct
+8,port_townsend,OrcaSound,annotation_level,table,Call/File,Call/File,correct
+8,port_townsend,OrcaSound,kw_annotation,text,pulsed_calls_only,pulsed_calls_only,correct
+8,port_townsend,OrcaSound,other_annotation,text,weak,file_level,wrong
+8,port_townsend,OrcaSound,uncertain_kw,text,excluded,excluded,correct
+8,port_townsend,OrcaSound,detector_preselected,text,False,True,wrong
+8,port_townsend,OrcaSound,lowpass_khz,text,16.5,16.5,correct
+9,Cpe_Elz,SIO,dataset,table,Cpe_Elz,Cpe_Elz,correct
+9,Cpe_Elz,SIO,location,table,Cape Elizabeth,Cape Elizabeth,correct
+9,Cpe_Elz,SIO,lat,table,47.36,47.36,correct
+9,Cpe_Elz,SIO,lon,table,-124.68,-124.68,correct
+9,Cpe_Elz,SIO,depth_m,table,100,100,correct
+9,Cpe_Elz,SIO,fs_khz,table,200.0,200.0,correct
+9,Cpe_Elz,SIO,recorder,table,HARP,HARP,correct
+9,Cpe_Elz,SIO,first_annotation,table,2011-05-26,2011-05-26,correct
+9,Cpe_Elz,SIO,last_annotation,table,2012-01-03,2012-01-03,correct
+9,Cpe_Elz,SIO,total_annotations,table,2159,2159,correct
+9,Cpe_Elz,SIO,preprocessing,table,None,None,correct
+9,Cpe_Elz,SIO,annotation_level,table,Call,Call,correct
+9,Cpe_Elz,SIO,kw_annotation,text,pulsed_calls_only,pulsed_calls_only,correct
+9,Cpe_Elz,SIO,other_annotation,text,weak,weak,correct
+9,Cpe_Elz,SIO,uncertain_kw,text,not_stated,excluded,wrong
+9,Cpe_Elz,SIO,detector_preselected,text,False,True,wrong
+9,Cpe_Elz,SIO,lowpass_khz,text,,,correct
+10,Quin_Can,SIO,dataset,table,Quin_Can,Quin_Can,correct
+10,Quin_Can,SIO,location,table,Quinault Canyon,Quinault Canyon,correct
+10,Quin_Can,SIO,lat,table,47.5,47.5,correct
+10,Quin_Can,SIO,lon,table,-125.35,-125.35,correct
+10,Quin_Can,SIO,depth_m,table,1400,1400,correct
+10,Quin_Can,SIO,fs_khz,table,200.0,200.0,correct
+10,Quin_Can,SIO,recorder,table,HARP,HARP,correct
+10,Quin_Can,SIO,first_annotation,table,2011-02-10,2011-02-10,correct
+10,Quin_Can,SIO,last_annotation,table,2011-08-09,2011-08-09,correct
+10,Quin_Can,SIO,total_annotations,table,636,636,correct
+10,Quin_Can,SIO,preprocessing,table,None,None,correct
+10,Quin_Can,SIO,annotation_level,table,Call,Call,correct
+10,Quin_Can,SIO,kw_annotation,text,pulsed_calls_only,pulsed_calls_only,correct
+10,Quin_Can,SIO,other_annotation,text,weak,weak,correct
+10,Quin_Can,SIO,uncertain_kw,text,not_stated,excluded,wrong
+10,Quin_Can,SIO,detector_preselected,text,False,True,wrong
+10,Quin_Can,SIO,lowpass_khz,text,,,correct
+11,Tekteksen,SIMRES,dataset,table,Tekteksen,Tekteksen,correct
+11,Tekteksen,SIMRES,location,table,Tekteksen,Tekteksen,correct
+11,Tekteksen,SIMRES,lat,table,48.78,48.78,correct
+11,Tekteksen,SIMRES,lon,table,-123.05,-123.05,correct
+11,Tekteksen,SIMRES,depth_m,table,27,27,correct
+11,Tekteksen,SIMRES,fs_khz,table,128.0,128.0,correct
+11,Tekteksen,SIMRES,recorder,table,Ocean Soncics IC Listen,Ocean Sonics icListen,paper_error_copied
+11,Tekteksen,SIMRES,first_annotation,table,2022-06-24,2022-06-24,correct
+11,Tekteksen,SIMRES,last_annotation,table,2022-10-03,2022-10-03,correct
+11,Tekteksen,SIMRES,total_annotations,table,4018,4018,correct
+11,Tekteksen,SIMRES,preprocessing,table,None,None,correct
+11,Tekteksen,SIMRES,annotation_level,table,Call,Call,correct
+11,Tekteksen,SIMRES,kw_annotation,text,complete,complete,correct
+11,Tekteksen,SIMRES,other_annotation,text,none,weak,wrong
+11,Tekteksen,SIMRES,uncertain_kw,text,not_stated,flagged,wrong
+11,Tekteksen,SIMRES,detector_preselected,text,False,False,correct
+11,Tekteksen,SIMRES,lowpass_khz,text,,50.0,wrong
+12,WVanIsl,DFO_CRP,dataset,table,WVanIsl,WVanIsl,correct
+12,WVanIsl,DFO_CRP,location,table,West Vancouver Island,West Vancouver Island,correct
+12,WVanIsl,DFO_CRP,lat,table,,,correct
+12,WVanIsl,DFO_CRP,lon,table,,,correct
+12,WVanIsl,DFO_CRP,depth_m,table,114,114,correct
+12,WVanIsl,DFO_CRP,fs_khz,table,16.384,16.384,correct
+12,WVanIsl,DFO_CRP,recorder,table,AURAL-M2,AURAL-M2,correct
+12,WVanIsl,DFO_CRP,first_annotation,table,2011-05-19,2011-05-19,correct
+12,WVanIsl,DFO_CRP,last_annotation,table,2012-05-25,2012-05-25,correct
+12,WVanIsl,DFO_CRP,total_annotations,table,114056,114056,correct
+12,WVanIsl,DFO_CRP,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+12,WVanIsl,DFO_CRP,annotation_level,table,Detection,Detection,correct
+12,WVanIsl,DFO_CRP,kw_annotation,text,complete,weak,wrong
+12,WVanIsl,DFO_CRP,other_annotation,text,none,weak,wrong
+12,WVanIsl,DFO_CRP,uncertain_kw,text,not_stated,not_stated,correct
+12,WVanIsl,DFO_CRP,detector_preselected,text,True,True,correct
+12,WVanIsl,DFO_CRP,lowpass_khz,text,,,correct
+13,NorthBc,DFO_CRP,dataset,table,NorthBC,NorthBc,correct
+13,NorthBc,DFO_CRP,location,table,Northern Mainland British Colombia,Northern Mainland British Columbia,paper_error_copied
+13,NorthBc,DFO_CRP,lat,table,,,correct
+13,NorthBc,DFO_CRP,lon,table,,,correct
+13,NorthBc,DFO_CRP,depth_m,table,35,35,correct
+13,NorthBc,DFO_CRP,fs_khz,table,16.0,16.0,correct
+13,NorthBc,DFO_CRP,recorder,table,SM2M,SM2M,correct
+13,NorthBc,DFO_CRP,first_annotation,table,2013-10-11,2013-10-11,correct
+13,NorthBc,DFO_CRP,last_annotation,table,2014-02-04,2014-02-04,correct
+13,NorthBc,DFO_CRP,total_annotations,table,44818,44818,correct
+13,NorthBc,DFO_CRP,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+13,NorthBc,DFO_CRP,annotation_level,table,Detection,Detection,correct
+13,NorthBc,DFO_CRP,kw_annotation,text,complete,weak,wrong
+13,NorthBc,DFO_CRP,other_annotation,text,none,weak,wrong
+13,NorthBc,DFO_CRP,uncertain_kw,text,not_stated,not_stated,correct
+13,NorthBc,DFO_CRP,detector_preselected,text,True,True,correct
+13,NorthBc,DFO_CRP,lowpass_khz,text,,,correct
+14,CarmanahPt,DFO_WDLP,dataset,table,CarmanahPt,CarmanahPt,correct
+14,CarmanahPt,DFO_WDLP,location,table,Carmanah Point,Carmanah Point,correct
+14,CarmanahPt,DFO_WDLP,lat,table,,,correct
+14,CarmanahPt,DFO_WDLP,lon,table,,,correct
+14,CarmanahPt,DFO_WDLP,depth_m,table,55,55,correct
+14,CarmanahPt,DFO_WDLP,fs_khz,table,192.0,192.0,correct
+14,CarmanahPt,DFO_WDLP,recorder,table,SoundTrap 6249,SoundTrap 6249,correct
+14,CarmanahPt,DFO_WDLP,first_annotation,table,2022-03-08,2022-03-08,correct
+14,CarmanahPt,DFO_WDLP,last_annotation,table,2022-06-29,2022-06-29,correct
+14,CarmanahPt,DFO_WDLP,total_annotations,table,1774,1774,correct
+14,CarmanahPt,DFO_WDLP,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+14,CarmanahPt,DFO_WDLP,annotation_level,table,Detection,Detection,correct
+14,CarmanahPt,DFO_WDLP,kw_annotation,text,weak,weak,correct
+14,CarmanahPt,DFO_WDLP,other_annotation,text,none,weak,wrong
+14,CarmanahPt,DFO_WDLP,uncertain_kw,text,not_stated,not_stated,correct
+14,CarmanahPt,DFO_WDLP,detector_preselected,text,True,True,correct
+14,CarmanahPt,DFO_WDLP,lowpass_khz,text,,,correct
+15,StrGeoN1,DFO_WDLP,dataset,table,StrGeoN1,StrGeoN1,correct
+15,StrGeoN1,DFO_WDLP,location,table,Strait of Georgia North 1,Strait of Georgia North 1,correct
+15,StrGeoN1,DFO_WDLP,lat,table,,,correct
+15,StrGeoN1,DFO_WDLP,lon,table,,,correct
+15,StrGeoN1,DFO_WDLP,depth_m,table,72,72,correct
+15,StrGeoN1,DFO_WDLP,fs_khz,table,256.0,256.0,correct
+15,StrGeoN1,DFO_WDLP,recorder,table,AMAR 610,AMAR 610,correct
+15,StrGeoN1,DFO_WDLP,first_annotation,table,2021-09-05,2021-09-05,correct
+15,StrGeoN1,DFO_WDLP,last_annotation,table,2021-10-01,2021-10-01,correct
+15,StrGeoN1,DFO_WDLP,total_annotations,table,2234,2234,correct
+15,StrGeoN1,DFO_WDLP,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+15,StrGeoN1,DFO_WDLP,annotation_level,table,Detection,Detection,correct
+15,StrGeoN1,DFO_WDLP,kw_annotation,text,weak,weak,correct
+15,StrGeoN1,DFO_WDLP,other_annotation,text,none,weak,wrong
+15,StrGeoN1,DFO_WDLP,uncertain_kw,text,not_stated,not_stated,correct
+15,StrGeoN1,DFO_WDLP,detector_preselected,text,True,True,correct
+15,StrGeoN1,DFO_WDLP,lowpass_khz,text,,,correct
+16,StrGeoN2,DFO_WDLP,dataset,table,StrGeoN1,StrGeoN2,paper_error_copied
+16,StrGeoN2,DFO_WDLP,location,table,Strait of Georgia North 2,Strait of Georgia North 2,correct
+16,StrGeoN2,DFO_WDLP,lat,table,,,correct
+16,StrGeoN2,DFO_WDLP,lon,table,,,correct
+16,StrGeoN2,DFO_WDLP,depth_m,table,72,72,correct
+16,StrGeoN2,DFO_WDLP,fs_khz,table,256.0,256.0,correct
+16,StrGeoN2,DFO_WDLP,recorder,table,AMAR 617,AMAR 617,correct
+16,StrGeoN2,DFO_WDLP,first_annotation,table,2021-11-27,2021-11-27,correct
+16,StrGeoN2,DFO_WDLP,last_annotation,table,2021-11-28,2021-11-28,correct
+16,StrGeoN2,DFO_WDLP,total_annotations,table,237,237,correct
+16,StrGeoN2,DFO_WDLP,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+16,StrGeoN2,DFO_WDLP,annotation_level,table,Detection,Detection,correct
+16,StrGeoN2,DFO_WDLP,kw_annotation,text,weak,weak,correct
+16,StrGeoN2,DFO_WDLP,other_annotation,text,none,weak,wrong
+16,StrGeoN2,DFO_WDLP,uncertain_kw,text,not_stated,not_stated,correct
+16,StrGeoN2,DFO_WDLP,detector_preselected,text,True,True,correct
+16,StrGeoN2,DFO_WDLP,lowpass_khz,text,,,correct
+17,StrGeoS1,DFO_WDLP,dataset,table,StrGeoS1,StrGeoS1,correct
+17,StrGeoS1,DFO_WDLP,location,table,Strait of Georgia South 1,Strait of Georgia South 1,correct
+17,StrGeoS1,DFO_WDLP,lat,table,,,correct
+17,StrGeoS1,DFO_WDLP,lon,table,,,correct
+17,StrGeoS1,DFO_WDLP,depth_m,table,193,193,correct
+17,StrGeoS1,DFO_WDLP,fs_khz,table,256.0,256.0,correct
+17,StrGeoS1,DFO_WDLP,recorder,table,AMAR 607,AMAR 607,correct
+17,StrGeoS1,DFO_WDLP,first_annotation,table,2021-11-11,2021-11-11,correct
+17,StrGeoS1,DFO_WDLP,last_annotation,table,"2021-11,18",2021-11-18,wrong
+17,StrGeoS1,DFO_WDLP,total_annotations,table,435,435,correct
+17,StrGeoS1,DFO_WDLP,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+17,StrGeoS1,DFO_WDLP,annotation_level,table,Detection,Detection,correct
+17,StrGeoS1,DFO_WDLP,kw_annotation,text,weak,weak,correct
+17,StrGeoS1,DFO_WDLP,other_annotation,text,none,weak,wrong
+17,StrGeoS1,DFO_WDLP,uncertain_kw,text,not_stated,not_stated,correct
+17,StrGeoS1,DFO_WDLP,detector_preselected,text,True,True,correct
+17,StrGeoS1,DFO_WDLP,lowpass_khz,text,,,correct
+18,StrGeoS2,DFO_WDLP,dataset,table,StrGeosS2,StrGeoS2,paper_error_copied
+18,StrGeoS2,DFO_WDLP,location,table,Strait of Georgia South 2,Strait of Georgia South 2,correct
+18,StrGeoS2,DFO_WDLP,lat,table,,,correct
+18,StrGeoS2,DFO_WDLP,lon,table,,,correct
+18,StrGeoS2,DFO_WDLP,depth_m,table,193,193,correct
+18,StrGeoS2,DFO_WDLP,fs_khz,table,256.0,256.0,correct
+18,StrGeoS2,DFO_WDLP,recorder,table,AMAR 779,AMAR 779,correct
+18,StrGeoS2,DFO_WDLP,first_annotation,table,2021-09-04,2021-09-04,correct
+18,StrGeoS2,DFO_WDLP,last_annotation,table,2021-09-16,2021-09-16,correct
+18,StrGeoS2,DFO_WDLP,total_annotations,table,1590,1590,correct
+18,StrGeoS2,DFO_WDLP,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+18,StrGeoS2,DFO_WDLP,annotation_level,table,Detection,Detection,correct
+18,StrGeoS2,DFO_WDLP,kw_annotation,text,weak,weak,correct
+18,StrGeoS2,DFO_WDLP,other_annotation,text,none,weak,wrong
+18,StrGeoS2,DFO_WDLP,uncertain_kw,text,not_stated,not_stated,correct
+18,StrGeoS2,DFO_WDLP,detector_preselected,text,True,True,correct
+18,StrGeoS2,DFO_WDLP,lowpass_khz,text,,,correct
+19,SwanChan,DFO_WDLP,dataset,table,SwanChan,SwanChan,correct
+19,SwanChan,DFO_WDLP,location,table,Swansen Channel,Swanson Channel,paper_error_copied
+19,SwanChan,DFO_WDLP,lat,table,,,correct
+19,SwanChan,DFO_WDLP,lon,table,,,correct
+19,SwanChan,DFO_WDLP,depth_m,table,245,245,correct
+19,SwanChan,DFO_WDLP,fs_khz,table,256.0,256.0,correct
+19,SwanChan,DFO_WDLP,recorder,table,AMAR 777,AMAR 777,correct
+19,SwanChan,DFO_WDLP,first_annotation,table,2021-11-13,2021-11-13,correct
+19,SwanChan,DFO_WDLP,last_annotation,table,2022-01-09,2022-01-09,correct
+19,SwanChan,DFO_WDLP,total_annotations,table,4138,4138,correct
+19,SwanChan,DFO_WDLP,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+19,SwanChan,DFO_WDLP,annotation_level,table,Detection,Detection,correct
+19,SwanChan,DFO_WDLP,kw_annotation,text,weak,weak,correct
+19,SwanChan,DFO_WDLP,other_annotation,text,none,weak,wrong
+19,SwanChan,DFO_WDLP,uncertain_kw,text,not_stated,not_stated,correct
+19,SwanChan,DFO_WDLP,detector_preselected,text,True,True,correct
+19,SwanChan,DFO_WDLP,lowpass_khz,text,,,correct
+20,HE_67391498,UAF_NGOS,dataset,table,HE_67391498,HE_67391498,correct
+20,HE_67391498,UAF_NGOS,location,table,Hinchinbroook Entrance,Hinchinbrook Entrance,paper_error_copied
+20,HE_67391498,UAF_NGOS,lat,table,60.31,60.31,correct
+20,HE_67391498,UAF_NGOS,lon,table,-146.97,-146.97,correct
+20,HE_67391498,UAF_NGOS,depth_m,table,42,42,correct
+20,HE_67391498,UAF_NGOS,fs_khz,table,24.0,24.0,correct
+20,HE_67391498,UAF_NGOS,recorder,table,ST300-67391498,ST300-67391498,correct
+20,HE_67391498,UAF_NGOS,first_annotation,table,2019-07-02,2019-07-02,correct
+20,HE_67391498,UAF_NGOS,last_annotation,table,2019-07-16,2019-07-16,correct
+20,HE_67391498,UAF_NGOS,total_annotations,table,9,9,correct
+20,HE_67391498,UAF_NGOS,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+20,HE_67391498,UAF_NGOS,annotation_level,table,Call,Call,correct
+20,HE_67391498,UAF_NGOS,kw_annotation,text,complete,pulsed_calls_only,wrong
+20,HE_67391498,UAF_NGOS,other_annotation,text,none,weak,wrong
+20,HE_67391498,UAF_NGOS,uncertain_kw,text,not_stated,not_stated,correct
+20,HE_67391498,UAF_NGOS,detector_preselected,text,False,True,wrong
+20,HE_67391498,UAF_NGOS,lowpass_khz,text,,,correct
+21,HE_67424266,UAF_NGOS,dataset,table,HE_67424266,HE_67424266,correct
+21,HE_67424266,UAF_NGOS,location,table,Hinchinbroook Entrance,Hinchinbrook Entrance,paper_error_copied
+21,HE_67424266,UAF_NGOS,lat,table,60.31,60.31,correct
+21,HE_67424266,UAF_NGOS,lon,table,-146.97,-146.97,correct
+21,HE_67424266,UAF_NGOS,depth_m,table,42,42,correct
+21,HE_67424266,UAF_NGOS,fs_khz,table,24.0,24.0,correct
+21,HE_67424266,UAF_NGOS,recorder,table,ST300-67424266,ST300-67424266,correct
+21,HE_67424266,UAF_NGOS,first_annotation,table,2019-10-23,2019-10-23,correct
+21,HE_67424266,UAF_NGOS,last_annotation,table,2020-05-30,2020-05-30,correct
+21,HE_67424266,UAF_NGOS,total_annotations,table,294,294,correct
+21,HE_67424266,UAF_NGOS,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+21,HE_67424266,UAF_NGOS,annotation_level,table,Call,Call,correct
+21,HE_67424266,UAF_NGOS,kw_annotation,text,complete,pulsed_calls_only,wrong
+21,HE_67424266,UAF_NGOS,other_annotation,text,weak,weak,correct
+21,HE_67424266,UAF_NGOS,uncertain_kw,text,not_stated,not_stated,correct
+21,HE_67424266,UAF_NGOS,detector_preselected,text,False,True,wrong
+21,HE_67424266,UAF_NGOS,lowpass_khz,text,,,correct
+22,KB_5354,UAF_NGOS,dataset,table,KB_5354,KB_5354,correct
+22,KB_5354,UAF_NGOS,location,table,Kachemak Bay,Kachemak Bay,correct
+22,KB_5354,UAF_NGOS,lat,table,59.88,59.88,correct
+22,KB_5354,UAF_NGOS,lon,table,-151.85,-151.85,correct
+22,KB_5354,UAF_NGOS,depth_m,table,21,21,correct
+22,KB_5354,UAF_NGOS,fs_khz,table,24.0,24.0,correct
+22,KB_5354,UAF_NGOS,recorder,table,ST300-5354,ST300-5354,correct
+22,KB_5354,UAF_NGOS,first_annotation,table,2021-07-30,2021-07-30,correct
+22,KB_5354,UAF_NGOS,last_annotation,table,2021-08-08,2021-08-08,correct
+22,KB_5354,UAF_NGOS,total_annotations,table,32,32,correct
+22,KB_5354,UAF_NGOS,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+22,KB_5354,UAF_NGOS,annotation_level,table,Call,Call,correct
+22,KB_5354,UAF_NGOS,kw_annotation,text,complete,pulsed_calls_only,wrong
+22,KB_5354,UAF_NGOS,other_annotation,text,weak,weak,correct
+22,KB_5354,UAF_NGOS,uncertain_kw,text,not_stated,not_stated,correct
+22,KB_5354,UAF_NGOS,detector_preselected,text,False,True,wrong
+22,KB_5354,UAF_NGOS,lowpass_khz,text,,,correct
+23,KB_67424266,UAF_NGOS,dataset,table,KB_67424266,KB_67424266,correct
+23,KB_67424266,UAF_NGOS,location,table,Kachemak Bay,Kachemak Bay,correct
+23,KB_67424266,UAF_NGOS,lat,table,59.88,59.88,correct
+23,KB_67424266,UAF_NGOS,lon,table,-151.85,-151.85,correct
+23,KB_67424266,UAF_NGOS,depth_m,table,21,21,correct
+23,KB_67424266,UAF_NGOS,fs_khz,table,24.0,24.0,correct
+23,KB_67424266,UAF_NGOS,recorder,table,ST300-67424266,ST300-67424266,correct
+23,KB_67424266,UAF_NGOS,first_annotation,table,2020-08-13,2020-08-13,correct
+23,KB_67424266,UAF_NGOS,last_annotation,table,2021-03-29,2021-03-29,correct
+23,KB_67424266,UAF_NGOS,total_annotations,table,299,299,correct
+23,KB_67424266,UAF_NGOS,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+23,KB_67424266,UAF_NGOS,annotation_level,table,Call,Call,correct
+23,KB_67424266,UAF_NGOS,kw_annotation,text,complete,pulsed_calls_only,wrong
+23,KB_67424266,UAF_NGOS,other_annotation,text,weak,weak,correct
+23,KB_67424266,UAF_NGOS,uncertain_kw,text,not_stated,not_stated,correct
+23,KB_67424266,UAF_NGOS,detector_preselected,text,False,True,wrong
+23,KB_67424266,UAF_NGOS,lowpass_khz,text,,,correct
+24,KB_67383303,UAF_NGOS,dataset,table,KB_67383303,KB_67383303,correct
+24,KB_67383303,UAF_NGOS,location,table,Kachemak Bay,Kachemak Bay,correct
+24,KB_67383303,UAF_NGOS,lat,table,59.88,59.88,correct
+24,KB_67383303,UAF_NGOS,lon,table,-151.85,-151.85,correct
+24,KB_67383303,UAF_NGOS,depth_m,table,21,21,correct
+24,KB_67383303,UAF_NGOS,fs_khz,table,24.0,24.0,correct
+24,KB_67383303,UAF_NGOS,recorder,table,ST300-67383303,ST300-67383303,correct
+24,KB_67383303,UAF_NGOS,first_annotation,table,2022-05-13,2022-05-13,correct
+24,KB_67383303,UAF_NGOS,last_annotation,table,2022-05-13,2022-05-13,correct
+24,KB_67383303,UAF_NGOS,total_annotations,table,450,450,correct
+24,KB_67383303,UAF_NGOS,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+24,KB_67383303,UAF_NGOS,annotation_level,table,Call,Call,correct
+24,KB_67383303,UAF_NGOS,kw_annotation,text,complete,pulsed_calls_only,wrong
+24,KB_67383303,UAF_NGOS,other_annotation,text,weak,weak,correct
+24,KB_67383303,UAF_NGOS,uncertain_kw,text,not_stated,not_stated,correct
+24,KB_67383303,UAF_NGOS,detector_preselected,text,False,True,wrong
+24,KB_67383303,UAF_NGOS,lowpass_khz,text,,,correct
+25,MS_5360,UAF_NGOS,dataset,table,MS_5360,MS_5360,correct
+25,MS_5360,UAF_NGOS,location,table,Montague Strait,Montague Strait,correct
+25,MS_5360,UAF_NGOS,lat,table,60.18,60.18,correct
+25,MS_5360,UAF_NGOS,lon,table,-147.82,-147.82,correct
+25,MS_5360,UAF_NGOS,depth_m,table,35,35,correct
+25,MS_5360,UAF_NGOS,fs_khz,table,24.0,24.0,correct
+25,MS_5360,UAF_NGOS,recorder,table,ST500-5360,ST500-5360,correct
+25,MS_5360,UAF_NGOS,first_annotation,table,2020-09-18,2020-09-18,correct
+25,MS_5360,UAF_NGOS,last_annotation,table,2021-06-03,2021-06-03,correct
+25,MS_5360,UAF_NGOS,total_annotations,table,97,97,correct
+25,MS_5360,UAF_NGOS,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+25,MS_5360,UAF_NGOS,annotation_level,table,Call,Call,correct
+25,MS_5360,UAF_NGOS,kw_annotation,text,complete,pulsed_calls_only,wrong
+25,MS_5360,UAF_NGOS,other_annotation,text,none,weak,wrong
+25,MS_5360,UAF_NGOS,uncertain_kw,text,not_stated,not_stated,correct
+25,MS_5360,UAF_NGOS,detector_preselected,text,False,True,wrong
+25,MS_5360,UAF_NGOS,lowpass_khz,text,,,correct
+26,MS_6897,UAF_NGOS,dataset,table,MS_6897,MS_6897,correct
+26,MS_6897,UAF_NGOS,location,table,Montague Strait,Montague Strait,correct
+26,MS_6897,UAF_NGOS,lat,table,60.18,60.18,correct
+26,MS_6897,UAF_NGOS,lon,table,-147.82,-147.82,correct
+26,MS_6897,UAF_NGOS,depth_m,table,35,35,correct
+26,MS_6897,UAF_NGOS,fs_khz,table,24.0,24.0,correct
+26,MS_6897,UAF_NGOS,recorder,table,ST600-6897,ST600-6897,correct
+26,MS_6897,UAF_NGOS,first_annotation,table,2023-04-28,2023-04-28,correct
+26,MS_6897,UAF_NGOS,last_annotation,table,2023-04-28,2023-04-28,correct
+26,MS_6897,UAF_NGOS,total_annotations,table,373,373,correct
+26,MS_6897,UAF_NGOS,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+26,MS_6897,UAF_NGOS,annotation_level,table,Call,Call,correct
+26,MS_6897,UAF_NGOS,kw_annotation,text,complete,pulsed_calls_only,wrong
+26,MS_6897,UAF_NGOS,other_annotation,text,none,weak,wrong
+26,MS_6897,UAF_NGOS,uncertain_kw,text,not_stated,not_stated,correct
+26,MS_6897,UAF_NGOS,detector_preselected,text,False,True,wrong
+26,MS_6897,UAF_NGOS,lowpass_khz,text,,,correct
+27,MS_671879205,UAF_NGOS,dataset,table,MS_671879205,MS_671879205,correct
+27,MS_671879205,UAF_NGOS,location,table,Montague Strait,Montague Strait,correct
+27,MS_671879205,UAF_NGOS,lat,table,60.18,60.18,correct
+27,MS_671879205,UAF_NGOS,lon,table,-147.82,-147.82,correct
+27,MS_671879205,UAF_NGOS,depth_m,table,35,35,correct
+27,MS_671879205,UAF_NGOS,fs_khz,table,24.0,24.0,correct
+27,MS_671879205,UAF_NGOS,recorder,table,ST500-671879205,ST500-671879205,correct
+27,MS_671879205,UAF_NGOS,first_annotation,table,2019-06-04,2019-06-04,correct
+27,MS_671879205,UAF_NGOS,last_annotation,table,2020-06-01,2020-06-01,correct
+27,MS_671879205,UAF_NGOS,total_annotations,table,464,464,correct
+27,MS_671879205,UAF_NGOS,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+27,MS_671879205,UAF_NGOS,annotation_level,table,Call,Call,correct
+27,MS_671879205,UAF_NGOS,kw_annotation,text,complete,pulsed_calls_only,wrong
+27,MS_671879205,UAF_NGOS,other_annotation,text,weak,weak,correct
+27,MS_671879205,UAF_NGOS,uncertain_kw,text,not_stated,not_stated,correct
+27,MS_671879205,UAF_NGOS,detector_preselected,text,False,True,wrong
+27,MS_671879205,UAF_NGOS,lowpass_khz,text,,,correct
+28,RB_335826997,UAF_NGOS,dataset,table,RB_335826997,RB_335826997,correct
+28,RB_335826997,UAF_NGOS,location,table,Resurrection Bay,Resurrection Bay,correct
+28,RB_335826997,UAF_NGOS,lat,table,59.73,59.73,correct
+28,RB_335826997,UAF_NGOS,lon,table,-149.53,-149.53,correct
+28,RB_335826997,UAF_NGOS,depth_m,table,34,34,correct
+28,RB_335826997,UAF_NGOS,fs_khz,table,24.0,24.0,correct
+28,RB_335826997,UAF_NGOS,recorder,table,ST300-335826997,ST300-335826997,correct
+28,RB_335826997,UAF_NGOS,first_annotation,table,2019-11-21,2019-11-21,correct
+28,RB_335826997,UAF_NGOS,last_annotation,table,2020-02-24,2020-02-24,correct
+28,RB_335826997,UAF_NGOS,total_annotations,table,12,12,correct
+28,RB_335826997,UAF_NGOS,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+28,RB_335826997,UAF_NGOS,annotation_level,table,Call,Call,correct
+28,RB_335826997,UAF_NGOS,kw_annotation,text,complete,pulsed_calls_only,wrong
+28,RB_335826997,UAF_NGOS,other_annotation,text,none,weak,wrong
+28,RB_335826997,UAF_NGOS,uncertain_kw,text,not_stated,not_stated,correct
+28,RB_335826997,UAF_NGOS,detector_preselected,text,False,True,wrong
+28,RB_335826997,UAF_NGOS,lowpass_khz,text,,,correct
+29,RB_67424266,UAF_NGOS,dataset,table,RB_67424266,RB_67424266,correct
+29,RB_67424266,UAF_NGOS,location,table,Resurrection Bay,Resurrection Bay,correct
+29,RB_67424266,UAF_NGOS,lat,table,59.733,59.733,correct
+29,RB_67424266,UAF_NGOS,lon,table,149.53,-149.53,paper_error_copied
+29,RB_67424266,UAF_NGOS,depth_m,table,34,34,correct
+29,RB_67424266,UAF_NGOS,fs_khz,table,24.0,24.0,correct
+29,RB_67424266,UAF_NGOS,recorder,table,ST300-67424267,ST300-67424266,paper_error_copied
+29,RB_67424266,UAF_NGOS,first_annotation,table,2019-06-10,2019-06-10,correct
+29,RB_67424266,UAF_NGOS,last_annotation,table,2019-06-10,2019-06-10,correct
+29,RB_67424266,UAF_NGOS,total_annotations,table,5,5,correct
+29,RB_67424266,UAF_NGOS,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+29,RB_67424266,UAF_NGOS,annotation_level,table,Call,Call,correct
+29,RB_67424266,UAF_NGOS,kw_annotation,text,complete,pulsed_calls_only,wrong
+29,RB_67424266,UAF_NGOS,other_annotation,text,none,weak,wrong
+29,RB_67424266,UAF_NGOS,uncertain_kw,text,not_stated,not_stated,correct
+29,RB_67424266,UAF_NGOS,detector_preselected,text,False,True,wrong
+29,RB_67424266,UAF_NGOS,lowpass_khz,text,,,correct
+30,Field_HTI,UAF_NGOS,dataset,table,Field_HTI,Field_HTI,correct
+30,Field_HTI,UAF_NGOS,location,table,Kenai Fjords and Prince William Sound*,Kenai Fjords and Prince William Sound*,correct
+30,Field_HTI,UAF_NGOS,lat,table,60.15,60.15,correct
+30,Field_HTI,UAF_NGOS,lon,table,-147.59,-147.59,correct
+30,Field_HTI,UAF_NGOS,depth_m,table,8-10,8-10,correct
+30,Field_HTI,UAF_NGOS,fs_khz,table,24.0,24.0,correct
+30,Field_HTI,UAF_NGOS,recorder,table,HTI-96 min TASCAM DR100,HTI-96 min TASCAM DR100,correct
+30,Field_HTI,UAF_NGOS,first_annotation,table,2019-05-21,2019-05-21,correct
+30,Field_HTI,UAF_NGOS,last_annotation,table,2021-06-08,2021-06-08,correct
+30,Field_HTI,UAF_NGOS,total_annotations,table,6360,6360,correct
+30,Field_HTI,UAF_NGOS,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+30,Field_HTI,UAF_NGOS,annotation_level,table,Call,Call,correct
+30,Field_HTI,UAF_NGOS,kw_annotation,text,pulsed_calls_only,pulsed_calls_only,correct
+30,Field_HTI,UAF_NGOS,other_annotation,text,weak,weak,correct
+30,Field_HTI,UAF_NGOS,uncertain_kw,text,not_stated,not_stated,correct
+30,Field_HTI,UAF_NGOS,detector_preselected,text,False,False,correct
+30,Field_HTI,UAF_NGOS,lowpass_khz,text,,,correct
+31,Field_SondTrap,UAF_NGOS,dataset,table,Field_SondTrap,Field_SondTrap,correct
+31,Field_SondTrap,UAF_NGOS,location,table,Kenai Fjords and Prince William Sound*,Kenai Fjords and Prince William Sound*,correct
+31,Field_SondTrap,UAF_NGOS,lat,table,60.15,60.15,correct
+31,Field_SondTrap,UAF_NGOS,lon,table,-147.59,-147.59,correct
+31,Field_SondTrap,UAF_NGOS,depth_m,table,8-10,20-30,paper_error_copied
+31,Field_SondTrap,UAF_NGOS,fs_khz,table,24.0,24.0,correct
+31,Field_SondTrap,UAF_NGOS,recorder,table,ST300,ST300,correct
+31,Field_SondTrap,UAF_NGOS,first_annotation,table,2021-06-16,2021-06-16,correct
+31,Field_SondTrap,UAF_NGOS,last_annotation,table,2021-06-30,2021-06-30,correct
+31,Field_SondTrap,UAF_NGOS,total_annotations,table,1718,1718,correct
+31,Field_SondTrap,UAF_NGOS,preprocessing,table,PAMGuard WM,PAMGuard WM,correct
+31,Field_SondTrap,UAF_NGOS,annotation_level,table,Call,Call,correct
+31,Field_SondTrap,UAF_NGOS,kw_annotation,text,pulsed_calls_only,pulsed_calls_only,correct
+31,Field_SondTrap,UAF_NGOS,other_annotation,text,weak,weak,correct
+31,Field_SondTrap,UAF_NGOS,uncertain_kw,text,not_stated,not_stated,correct
+31,Field_SondTrap,UAF_NGOS,detector_preselected,text,True,False,wrong
+31,Field_SondTrap,UAF_NGOS,lowpass_khz,text,,,correct
