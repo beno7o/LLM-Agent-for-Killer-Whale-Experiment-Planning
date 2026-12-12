@@ -61,7 +61,7 @@ do not always match the annotation file or its own text:
 - Field_SondTrap depth 8–10 m → 20–30 m (text: the SoundTrap used after 16 June 2021 was deployed at 20–30 m).
 - Spelling: Barkley Canyon, Port Townsend, Hinchinbrook Entrance, Swanson Channel, British Columbia, icListen.
 
-**Text vs. Table 1 (kept, explained in `notes`)**
+**Text vs. Table 1 (kept, explained in `notes` or `evidence`)**
 - BoundaryPass: text 96 kHz, table 128 kHz; annotations reach 49.3 kHz (> 48 kHz Nyquist of 96 kHz), so 128 kHz.
 - StraitofGeorgia: 64 kHz until 2017, 128 kHz afterwards (annotations reach 61.9 kHz).
 - BarkleyCanyon depth 40 m (table) vs. 168 m (text); Tekteksen 128 kHz (table) vs. 64 or 55 kHz (text), depth 27 vs. 18 m.
@@ -69,7 +69,19 @@ do not always match the annotation file or its own text:
 - ONC: the provider section says killer whale whistles were completely annotated, Technical Validation says ONC
   considered only pulsed calls. The table uses the cautious value `pulsed_calls_only`.
 - Table 1 lists "None" as pre-processing for the JASCO deployments although the text says PAMlab detectors found
-  the encounters.
+  the encounters; the same holds for SIO (Triton click detector) and Orcasound (pre-labelled by a high-recall
+  classifier). `detector_preselected` follows the text (true); only the JASCO rows mention this in `notes`.
+- Field_HTI / Field_SondTrap: Table 1 lists PAMGuard WM, but the text describes the detector only for the moored
+  hydrophones; the focal follows are labelled `detector_preselected` = false (not mentioned in `notes`).
+- SIMRES: the text says "a high pass filter with reduced apparent sound intensities above 50 kHz"; this is read as a
+  50 kHz low-pass (`lowpass_khz` = 50).
+- DFO CRP: the text does not call the labels weak in so many words; `weak` is inferred from "all detections ... were
+  reviewed" (calls the detector missed have no label), as for DFO WDLP, whose text says weak.
+- Orcasound (found in the final check, 12 December): the text says files with the `OS` and `1562344334` prefixes
+  were sampled at 20 kHz and 9 kHz with a low-pass filter; only the `rpi` files are 48 kHz with the 16.5 kHz
+  low-pass. In orcasound_lab, 601 of the 1,316 annotations come from `OS` or `1562344334` files. The table keeps
+  Table 1's 48 kHz / 16.5 kHz, so `check_split` gives no low-bandwidth warning for orcasound_lab. No test item
+  depends on it.
 
 **Table 2 (not used; the tools count from the CSV)**
 - The class columns (KW, UndBio, Abiotic, HW) of WVanIsl and NorthBC are swapped.
@@ -77,6 +89,8 @@ do not always match the annotation file or its own text:
   626 killer whale annotations in total).
 - BarkleyCanyon undetermined biological 887 vs. 877 in the CSV; BoundaryPass lists 27 humpback annotations that are
   not in the CSV.
+- Tekteksen: the 21 non-killer-whale, non-abiotic annotations are listed as undetermined biological; in the CSV they
+  are humpback.
 
 Dates in Table 1 are local dates; they differ from the CSV's UTC dates by one day for a few DFO deployments (not errors).
 

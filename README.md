@@ -122,7 +122,7 @@ Details, error analysis and limitations: [REPORT.md](REPORT.md). Raw outputs are
 | held-out set, 20 items (written after v2 was frozen) | **80 %** | 40 % | 30 % |
 | splits that pass the checker (both sets) | 5/8 | 2/8 | 0/8 |
 
-The agent beats both baselines on both sets (paired McNemar p ≤ 0.022). The first version of the agent scored
+The agent beats both baselines on both sets (paired exact McNemar test, p < 0.025). The first version of the agent scored
 65 % / 60 %. Its error analysis led to a simpler tool interface and more guardrails, which cut failed tool calls
 from 59 to 8.
 
@@ -130,10 +130,11 @@ from 59 to 8.
 
 My Önlab ("independent lab") project ([separate repository](https://github.com/beno7o/Deep-Learning-for-Generalizable-Cetacean-Bioacoustic-Monitoring)) trains audio models on this dataset. As the course requires, this homework
 is a separate piece of work: a separate repository with its own code, its own data layer and its own deployment
-table. It does not import any Önlab code or Önlab results. The deployment table was rebuilt from the paper (Part 1)
-instead of being copied. The Önlab's hand-made deployment table and rules were used **only once, at the end**, as
-an answer key (`scripts/compare_onlab.py` → [results/onlab_comparison.md](results/onlab_comparison.md)). See
-[AI_USAGE.md](AI_USAGE.md).
+table. It does not import any Önlab code or Önlab results. The reference deployment table was rebuilt by hand from
+the paper instead of being copied. The Önlab's notes, rules and the first rows of its table were looked at once
+during planning, to decide how to keep the projects apart. They were compared with the homework **only once, at the
+end**, as an answer key (`scripts/compare_onlab.py` → [results/onlab_comparison.md](results/onlab_comparison.md)).
+See [AI_USAGE.md](AI_USAGE.md).
 
 ## Repository layout
 
@@ -142,7 +143,7 @@ src/dclde_agent/   config, db (SQLite), paper (parsed paper), llm (Ollama client
                    tools, server (MCP), agent (loop, guardrails, tracing, CLI), evaluate
 scripts/           fetch_paper, build_deployments (hand verification), make_testset, make_heldout, compare_onlab
 data/              deployments.csv (verified), corrections.csv, testset.jsonl, testset_heldout.jsonl, paper/
-results/           extraction/{direct,evidence}/, eval/{v1,v2,heldout}/, onlab_comparison.md, run logs
+results/           extraction/{direct,evidence}/, eval/{v1,v2,heldout,heldout_v1}/, onlab_comparison.md, run logs
 tests/             tools vs. pandas, guardrails, agent loop with a fake model, scoring
 ollama/Modelfile   8k-context variant of qwen3:8b
 ```

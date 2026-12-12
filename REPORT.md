@@ -40,7 +40,7 @@ It was finished **before** any LLM extraction was run. Details are in [DATA.md](
 - **The text and Table 1 disagree** in further places. Examples: BoundaryPass is given as 96 vs. 128 kHz;
   BarkleyCanyon's depth as 40 vs. 168 m; for ONC the provider section says whistles were completely annotated,
   while Technical Validation says only pulsed calls were considered. These values were kept, and the conflict is
-  explained in `notes`.
+  explained in the `notes` or `evidence` column.
 - **Table 2 has swapped columns** for two pairs of deployments. The tools therefore count from the CSV only.
 - **Same encounters on different deployments**, found as shared killer-whale UTC hours within a region:
   - HaroStraitNorth–HaroStraitSouth (54 h);
@@ -87,9 +87,10 @@ Full tables: `results/extraction/{direct,evidence}/scores.md`.
 
 **Findings**
 - **Copying is near perfect, including the errors.**
-  - The model reproduced 16 of the 17 corrected Table 1 values exactly as printed; the 17th differs only in letter
-    case.
-  - It made one copying mistake of its own: a date written as `2021-11,18`.
+  - In both variants the model reproduced all 17 corrected Table 1 values exactly as printed. (The score counts one
+    of them, `NorthBC` → NorthBc, as correct, because the comparison ignores letter case.)
+  - Its own copying mistakes: one in the direct run (a date written as `2021-11,18`), two in the evidence run (the
+    same date, and recorder `SoundTrap 6229` instead of 6249).
   - In its `notes` field it flagged none of the paper's errors or text–table conflicts; only 2–3 of the 32 rows
     have any note.
 
@@ -99,8 +100,12 @@ Full tables: `results/extraction/{direct,evidence}/scores.md`.
   - `detector_preselected` is answered "false" for most deployments, although e.g. JASCO's text says "Files that
     detected marine mammal signals were selected for human inspection".
   - `other_annotation` is often "none" when the text says other signals were reviewed or "should be considered weak".
-  - Weak DFO labels are called "complete", because "all detections ... were reviewed" sounds complete unless one
-    infers that calls the detector missed were never labelled.
+  - The two DFO CRP deployments are called "complete", because "all detections ... were reviewed" sounds complete
+    unless one infers that calls the detector missed were never labelled. (The DFO WDLP text says "weak" outright,
+    and those six rows are right.)
+  - Nine reference labels are judgment calls where the paper is unclear or contradicts itself (ONC whistles, DFO
+    CRP, the SIMRES filter, the Orcasound low-pass, detector pre-selection for SIO and the Alaska focal follows).
+    Even counting all nine in the model's favour, text accuracy stays below 70 % (69.4 % direct, 68.1 % evidence).
 - **Quoting the evidence first did not raise accuracy (65.0 → 65.6 %), but it shows why the model fails.**
   - Of the 55 wrong text fields in the evidence run, 29 had no supporting quote ("not stated"): the model did not
     find the sentence.
@@ -203,7 +208,8 @@ agent  (35.3 s)  "Propose a deployment-held-out split ... whose test set include
 **Test sets.** All answers were computed with pandas from the CSV, independently of `tools.py`.
 - **Main set** (`data/testset.jsonl`), 34 items:
   - 15 questions with a single answer;
-  - 10 **traps**: unsafe plans, expected verdict UNSAFE plus an explanation keyword;
+  - 10 **traps**: unsafe plans, expected verdict UNSAFE (whether the explanation names the reason is checked with
+    keywords and reported, but not scored);
   - 4 **controls**: safe plans, expected SAFE. They catch a model that calls everything unsafe;
   - 5 **split requests**: the answer must contain a split that passes `check_split` and the item's constraints.
 - **Held-out set** (`data/testset_heldout.jsonl`), 20 items of the same kinds (10 / 4 / 3 / 3):
@@ -298,14 +304,17 @@ For comparison: no_tools uses about 400 tokens per item and docs about 3,000. Wi
   - +47 / +50 percentage points over no_tools;
   - +26 / +40 over the table-in-the-prompt baseline.
 
-  All four differences are significant. The gain comes from data the model cannot know, from aggregates it cannot
-  compute reliably over a pasted table, and above all from split checking: 5/8 splits pass with tools v2 vs.
-  2/8 with docs and 0/8 with no_tools.
+  All four differences are significant. Where the gain comes from (both sets together, items gained minus lost):
+  - over no_tools, mostly from the questions: +17 of +26, i.e. data the model cannot know;
+  - over docs, from several kinds: questions +7 (facts the table does not contain, sums over many rows), safe
+    controls +5, split requests +3, traps +2.
+
+  Split requests: 5/8 pass with tools v2 vs. 2/8 with docs and 0/8 with no_tools.
 - **Iteration 2 vs. iteration 1.**
   - Failed tool calls dropped from 59 to 8 in total.
   - Accuracy went up by 14 points on the main set and 20 points on the held-out set, at fewer tool calls.
-  - The per-set improvement is not significant with 20–34 items. The held-out result shows that the changes were
-    not just fitted to the items that motivated them.
+  - The per-set improvement is not significant with 20–34 items (p = 0.18 and 0.22). The held-out set shows a
+    similar gain, which suggests that the changes were not just fitted to the items that motivated them.
 - **Controls catch overcautious models.** Both baselines reject safe plans; the docs baseline rejects all 7.
   Without controls, no_tools would look perfect on traps.
 
@@ -318,9 +327,10 @@ For comparison: no_tools uses about 400 tokens per item and docs about 3,000. Wi
   *Next fix:* resolve provider / region names in every tool with the same resolver.
 - **Parts of the question ignored** (h_q06, h_q08, q06): the provider in "which *Orcasound* deployment", the
   ecotype in an SRKW question answered from per-class counts, an ecotype passed as a deployment name.
-- **Hard leakage constraint in large splits** (s03, s04): the 3-hour overlap of orcasound_lab with three other Haro
-  Strait deployments. The model keeps putting it on the other side, loops on lookups, and the forced final answer
-  still fails.
+- **Leakage constraints in large splits** (s03, s04): both final splits put orcasound_lab on a different side from
+  the Haro Strait deployments it shares 3 hours with. s04 also separates HaroStraitNorth and HaroStraitSouth (54 h);
+  s03 also takes background from SwanChan (weak) and has OKW only in test. The model loops on lookups, and the
+  forced final answer still fails.
   *Next fix:* `check_split` suggests a minimal repair.
 - **Stopped without acting** (s05): "Let's call check_split ..." and then no call and no split. A guardrail for
   "split requested but none given" is missing.
@@ -336,8 +346,10 @@ For comparison: no_tools uses about 400 tokens per item and docs about 3,000. Wi
 ## 6. Comparison with the Önlab project (done once, at the end)
 
 The Önlab project ([repository](https://github.com/beno7o/Deep-Learning-for-Generalizable-Cetacean-Bioacoustic-Monitoring)) trains audio models on the same dataset and has its own hand-made deployment table and rules.
-This homework does not use them. `scripts/compare_onlab.py` reads them read-only, once, after everything above
-was finished ([results/onlab_comparison.md](results/onlab_comparison.md)). Nothing here was changed because of it.
+This homework does not import them. They were looked at once during planning (6 December: the Önlab's DCLDE README
+section, `rules.py` and the first rows of its deployment table), to decide how to keep the two projects apart;
+nothing was copied. `scripts/compare_onlab.py` reads them read-only, once, after everything above was finished
+([results/onlab_comparison.md](results/onlab_comparison.md)). Nothing here was changed because of it.
 
 - **Deployment table:** same 32 deployments, and 183 of 224 compared cells are identical. Providers and sample
   rates agree everywhere. The other 41 cells:
@@ -376,13 +388,16 @@ was finished ([results/onlab_comparison.md](results/onlab_comparison.md)). Nothi
   held-out score is the fair one.
 - **Speed is hardware-dependent.** Timings depend on whether the GPU is shared; the v1 main run and the direct
   extraction ran next to an Önlab training job.
+- **Gaps in the reference table found in the final check** (12 December, see [DATA.md](DATA.md)). For example, the
+  paper's text gives lower sample rates than Table 1 for part of the orcasound_lab files, so `check_split` misses a
+  low-bandwidth warning there. No test item depends on these values.
 
 ## 8. Reproduction
 
 See [README.md](README.md) for setup. With Ollama running:
 
 ```powershell
-.venv\Scripts\python -m dclde_agent.extract --variant direct          # Part 1 (~3-15 min)
+.venv\Scripts\python -m dclde_agent.extract --variant direct          # Part 1 (~3-16 min)
 .venv\Scripts\python -m dclde_agent.extract --variant evidence
 .venv\Scripts\python -m dclde_agent.evaluate                          # main set -> results/eval/v2
 .venv\Scripts\python -m dclde_agent.evaluate --testset data\testset_heldout.jsonl --out results\eval\heldout
