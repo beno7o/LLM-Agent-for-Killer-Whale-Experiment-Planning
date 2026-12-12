@@ -335,7 +335,7 @@ For comparison: no_tools uses about 400 tokens per item and docs about 3,000. Wi
 
 ## 6. Comparison with the Önlab project (done once, at the end)
 
-The Önlab project trains audio models on the same dataset and has its own hand-made deployment table and rules.
+The Önlab project ([repository](https://github.com/beno7o/Deep-Learning-for-Generalizable-Cetacean-Bioacoustic-Monitoring)) trains audio models on the same dataset and has its own hand-made deployment table and rules.
 This homework does not use them. `scripts/compare_onlab.py` reads them read-only, once, after everything above
 was finished ([results/onlab_comparison.md](results/onlab_comparison.md)). Nothing here was changed because of it.
 

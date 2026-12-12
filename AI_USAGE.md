@@ -25,7 +25,7 @@ I designed the project, checked the work, and am responsible for it. In particul
 ## Relation to the Önlab project
 
 As requested by the lecturer ("világosan különüljön el az önálló labor munkájától", i.e. keep it clearly separate
-from the independent-lab work), this homework is separate from my Önlab project, which trains audio models on the
+from the independent-lab work), this homework is separate from my Önlab project ([repository](https://github.com/beno7o/Deep-Learning-for-Generalizable-Cetacean-Bioacoustic-Monitoring)), which trains audio models on the
 same dataset:
 - separate repository, code and environment; no Önlab code is imported or copied;
 - the deployment table, annotation rules and split checks were rebuilt independently from the paper and the CSV;

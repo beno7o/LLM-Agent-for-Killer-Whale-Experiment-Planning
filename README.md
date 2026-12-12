@@ -128,7 +128,7 @@ from 59 to 8.
 
 ## Relation to the Önlab project
 
-My Önlab ("independent lab") project trains audio models on this dataset. As the course requires, this homework
+My Önlab ("independent lab") project ([separate repository](https://github.com/beno7o/Deep-Learning-for-Generalizable-Cetacean-Bioacoustic-Monitoring)) trains audio models on this dataset. As the course requires, this homework
 is a separate piece of work: a separate repository with its own code, its own data layer and its own deployment
 table. It does not import any Önlab code or Önlab results. The deployment table was rebuilt from the paper (Part 1)
 instead of being copied. The Önlab's hand-made deployment table and rules were used **only once, at the end**, as
