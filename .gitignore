@@ -16,3 +16,6 @@ data/paper/article.xml
 .vscode/
 .idea/
 .claude/
+
+# submission files (PDF, ZIP, signed forms)
+submission/

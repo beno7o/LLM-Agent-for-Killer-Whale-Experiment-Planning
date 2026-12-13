@@ -3,6 +3,14 @@
 Mid-term project report, *Integrated Large Language Models* (BMEVIMIMSMB002), 2026/27/1.
 Code, data layer and raw outputs: this repository ([README.md](README.md), [DATA.md](DATA.md)).
 
+## Summary
+
+**Objective.** The DCLDE 2027 killer whale dataset (207,574 annotations, 32 hydrophone deployments) is easy to misuse: some deployments recorded the same encounters, and some providers only reviewed detector output, so naive splits leak and unannotated audio is not a safe negative. Goal: a local LLM system that answers questions about the data and plans safe train/test splits.
+
+**Core idea.** qwen3:8b (Ollama, 8 GB GPU) acts as an agent with four read-only MCP tools over a hand-verified deployment table and the annotations. A split checker encodes the dataset's rules in code; guardrails send ungrounded or failing answers back to the model. Traced in Arize Phoenix.
+
+**Results.** Extracting the table from the paper, the LLM copied it almost perfectly, errors included (99.7 %), but read the labels from the text only 65 % correctly. The agent answered 79 % of 34 test items and 80 % of 20 held-out items, vs. 53/40 % with the table in the prompt and 32/30 % without data (McNemar p < 0.025).
+
 ## 1. Problem
 
 The DCLDE 2027 killer whale dataset (Palmer et al. 2025) has 207,574 annotations from 10 providers and 32
@@ -120,10 +128,16 @@ Full tables: `results/extraction/{direct,evidence}/scores.md`.
 ## 4. Part 2: the agent
 
 ```
- user (CLI) / evaluate.py ──> agent.py ──(OpenAI-compatible chat)──> Ollama: qwen3:8b, 8k context, thinking off
-                                │   tool calls over MCP (stdio)                     │ OpenTelemetry
-                                v                                                   v
-                         server.py: 4 read-only tools ──> SQLite (annotations + verified deployments)   Arize Phoenix
+user (CLI) / evaluate.py
+   │
+   v
+agent.py ──(OpenAI-compatible chat)──> Ollama: qwen3:8b, 8k context, thinking off
+   │  tool calls over MCP (stdio)              │ OpenTelemetry
+   v                                           v
+server.py: 4 read-only tools              Arize Phoenix
+   │
+   v
+SQLite (annotations + verified deployments)
 ```
 
 **Tools** (MCP server, Python SDK 2.x; all read-only, idempotent, closed-world):
@@ -185,18 +199,18 @@ background deployments and the model repairs it. The final answer of this run is
 guardrail gap described in §5.4:
 
 ```
-agent  (35.3 s)  "Propose a deployment-held-out split ... whose test set includes Tekteksen"
-  ChatCompletion  prompt 1166 tok, completion 19 tok  -> tool_calls
-  tool:deployment_summary  {"name": null}
-  ChatCompletion  prompt 2621 tok, completion 35 tok  -> tool_calls
-  tool:class_counts  {"by": "ecotype", ...}
-  ChatCompletion  prompt 3437 tok, completion 441 tok -> tool_calls
-  tool:check_split  {... all 31 others in train and background ...}            -> passed: false
-  ChatCompletion  prompt 4937 tok, completion 476 tok -> stop   (answer with a partly fixed split)
-  tool:check_split  [guardrail]                                                 -> passed: false (5 weak deployments as background)
-  ChatCompletion  prompt 5599 tok, completion 153 tok -> tool_calls
-  tool:check_split  {... weak deployments removed ...}                          -> passed: true
-  ChatCompletion  prompt 6226 tok, completion 212 tok -> stop
+agent (35.3 s) "Propose a deployment-held-out split ... whose test set includes Tekteksen"
+  ChatCompletion  prompt 1166 tok, completion 19 tok   -> tool_calls
+  tool:deployment_summary {"name": null}
+  ChatCompletion  prompt 2621 tok, completion 35 tok   -> tool_calls
+  tool:class_counts {"by": "ecotype", ...}
+  ChatCompletion  prompt 3437 tok, completion 441 tok  -> tool_calls
+  tool:check_split {... all 31 others in train and background ...}  -> passed: false
+  ChatCompletion  prompt 4937 tok, completion 476 tok  -> stop (answer with a partly fixed split)
+  tool:check_split [guardrail]  -> passed: false (5 weak deployments as background)
+  ChatCompletion  prompt 5599 tok, completion 153 tok  -> tool_calls
+  tool:check_split {... weak deployments removed ...}  -> passed: true
+  ChatCompletion  prompt 6226 tok, completion 212 tok  -> stop
 ```
 
 ![Phoenix trace](docs/phoenix_trace.jpg)
@@ -414,3 +428,23 @@ Raw outputs, one JSON line per item with the answer, every tool call, guardrail 
 | iteration-1 snapshot, held-out set | `results/eval/heldout_v1/` |
 | extraction | `results/extraction/` |
 | run logs | `results/run_log_*.txt` |
+
+## 9. Sources
+
+- K. J. Palmer et al. (2025). A Public Dataset of Annotated *Orcinus orca* Acoustic Signals for Detection and
+  Ecotype Classification. *Scientific Data*. [doi:10.1038/s41597-025-05281-5](https://doi.org/10.1038/s41597-025-05281-5).
+  The dataset paper: input of Part 1, source of the reference table and of the split rules.
+- DCLDE 2027 killer whale dataset (`Annotations.csv`), US National Centers for Environmental Information (NCEI).
+- Qwen Team (2025). Qwen3 Technical Report. arXiv:2505.09388. The model (`qwen3:8b`), run locally with
+  [Ollama](https://ollama.com).
+- [Model Context Protocol](https://modelcontextprotocol.io) and its Python SDK (tools);
+  [Arize Phoenix](https://phoenix.arize.com) with OpenInference (tracing).
+- Q. McNemar (1947). Note on the sampling error of the difference between correlated proportions or percentages.
+  *Psychometrika* 12(2), 153–157. The paired test in §5.
+
+## 10. Use of generative AI
+
+Claude Code (Claude Opus 5.5, Anthropic) was used as a coding and writing assistant: code, tests, the first draft
+of the reference table, the evaluation and the text of this report were made with it, under my direction and with
+my checks. Details are in [AI_USAGE.md](AI_USAGE.md). The faculty's declaration form (in Hungarian) is attached at
+the end of the PDF version of this report.
